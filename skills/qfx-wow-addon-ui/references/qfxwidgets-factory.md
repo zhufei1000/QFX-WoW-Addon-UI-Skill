@@ -8,6 +8,37 @@ The factory source of truth is the project's maintained `QFXWidgets.lua` provide
 
 ## 1. What it is
 
+### Start here: complete addon settings window
+
+For a standard QFX addon settings **main window**, use the complete composition below. `SkinFrame` or `DualRow` alone only supplies part of the UI. Read the maintained factory's opening recipe and `W.AddonWindowContract` before integrating a consumer.
+
+```lua
+local W = rawget(_G, "QFXWidgets") -- load the manager Config provider before this
+local frame = CreateFrame("Frame", nil, UIParent)
+frame:SetSize(880, 640)
+frame:SetPoint("CENTER")
+local chrome = W:AddonWindow(frame, {
+    title = "QFXUnitframes", version = ns.version,
+    locale = ns.GetActiveUILanguage and ns.GetActiveUILanguage() or nil,
+    repository = "https://github.com/zhufei1000/QFXUnitframes",
+})
+-- Parent navigation and pages to chrome.content, which excludes header/footer.
+frame:Show()
+-- In integration tests:
+local complete, missing = W:ValidateAddonWindow(frame)
+assert(complete, table.concat(missing, ", "))
+```
+
+- Capability: `ADDON_WINDOW_REVISION=1`, on singleton `VERSION=51`. The installer runs on both fresh loading and the existing-singleton early-return path, preserving factory identity and existing callbacks. Check the capability rather than assuming every VERSION=51 provider contains it.
+- Required `spec`: `title`, `version` (consumer-owned metadata, never the provider's version). Optional: `locale` (enUS/zhCN/zhTW; defaults to client), `author` (defaults to localized Qunfeixuan), `repository`, `contacts`, `headerHeight` (minimum 64), `onClose(frame)` (defaults to hiding frame). Host owns position, size, scale, movement, saved state and page business logic. Minimum main-window width is 520.
+- Defaults include the **entire** inventory: skin + orange/blue perimeter; left QFX emblem + meteor background; visible title + texture X; localized author + consumer version; QQ, Discord, GitHub icons with localized copy dialogs; safe content anchors (16px padding, 64px header, 20px footer). Art and icon paths come from the provider's `W.Brand`, including `contactRoot`; no copied consumer assets. Brand artwork is static by default, with no added animation job.
+- QQ defaults to `1049855225`, Discord to `https://discord.gg/HVJ2y4v7k4`. Pass the consumer's verified `repository`; otherwise GitHub points to the author profile `https://github.com/zhufei1000`. Each icon opens `W:CopyDialog` with Ctrl+C instructions and follows the host's effective scale. Repeated clicks close the previous dialog; closing the window or changing locale closes it.
+- `W:AddonWindow(frame, nextSpec)` or `chrome:Update(nextSpec)` updates the existing composition; it does not recreate art/buttons, add refresh callbacks, or stack lifecycle/hover hooks. Rebuild only business-page owners with `BeginPage`/`EndPage`. Returned API: `content`, `banner`, `title`, `close`, `footer.author`, `footer.version`, `footer.buttons`, `Update`, `Layout`, `Validate`, `CloseCopyDialog`.
+- `COPY_DIALOG_REVISION=2` places the modal on `FULLSCREEN_DIALOG`, at frame level `max(300, ownerLevel + 100)`. `CopyDialog` accepts `opts.owner`; `AddonWindow` forwards its host automatically. The panel, input and close/action buttons have explicit increasing levels above the dim backdrop. This upgrades an existing revision-1 factory without replacing the singleton; test both normal DIALOG hosts and high-level FULLSCREEN_DIALOG hosts.
+- `contacts` may replace the defaults with up to three `{ key, title, value, icon | texture }` entries. `icon` is relative to the provider's contact media directory; `texture` is an explicit file path. Only an explicit `contacts=false` opts out; omitted configuration must not silently remove contacts. Specialized non-settings windows may keep using lower-level chrome.
+- `ValidateAddonWindow(frame)` / `chrome:Validate()` returns `ok, missingParts`. It checks required metadata, width, gradient perimeter, visible logo/meteor/title/close/author/version, contacts and content ownership. This catches structural omissions; it does not replace an in-game visual check or prove texture files exist on disk. Verify provider media paths separately.
+- Regression gate: the maintained manager's `lua tools/validate_addon_window.lua enUS` (also zhCN/zhTW), plus a real consumer integration test. Check all three contact destinations, localized labels, close/Esc, dialog replacement/scale, repeated rebuilds, missing-part diagnostics and older-singleton upgrades. Do not call a controls-only conversion a complete main-window migration.
+
 - One drop-in file, `QFXWidgets.lua`, global `QFXWidgets` plus `ns.QFXWidgets`.
 - Pure library: no SavedVariables, no events, no permanent `OnUpdate`. It only builds frames. All state lives in the host's `getValue` / `setValue` closures.
 - One custom-drawn renderer (the QFXUI blue/navy skin). Controls use solid-color layers and bundled artwork. Blizzard assets are used for `ColorPickerFrame` and the options gear glyph; dropdowns use the bundled white chevron, and window close buttons use a white-alpha X texture tinted by the factory. Rounded-control art (switch capsule, circle knob, slider thumb) ships with the provider and has drawn fallbacks.
@@ -222,3 +253,83 @@ Standalone helpers return raw controls:
 - Are destructive actions routed through `W:Confirm`, and combat-blocked controls through `blockInCombat` + `combatTooltip`?
 - Is the factory copy unmodified except for its `VERSION` when a real factory update is intended?
 - Are the rounded controls rendering from the bundled media (library addon installed or media shipped) instead of the mask fallback, and is the loaded factory copy the highest `VERSION`?
+
+## 12. Singleton drift, byte identity, and upgrade regression
+
+`VERSION` is a compatibility guard, not an identity. Read the guard literally:
+
+- **Equal version**: the first loaded copy keeps the table; every later copy only runs its
+  capability installers (`InstallAddonToggle`, `InstallMotion`, `InstallSpeechBubble`,
+  `InstallStatusTicker`, `InstallBrandImages`) and returns. Controls, tokens and skin therefore
+  come from whichever copy loaded first.
+- **Higher version**: the later file re-runs its whole body over the *shared* table. Fields it
+  redefines are overwritten, fields it no longer defines survive from the lower copy.
+
+So a set of equal-version, byte-different copies produces a hybrid factory: the visual baseline
+from the earliest loaded file, some capabilities from the newest. Nothing in game reports which
+file won. Do not try to diagnose that from `/dump QFXWidgets.VERSION`; it prints the same number
+for every copy.
+
+### Drift identity
+
+- Identity is the file **sha256**, plus the sorted public method surface (`function W:name(` /
+  `W.name = function(`) hashed as a cheap "same build?" signal.
+- A copy is clean only when its sha256 equals the canonical file's sha256.
+- `VERSION` still matters for the guard, so bump it whenever behaviour changes — but a matching
+  number never proves matching code.
+
+### Tool
+
+```bash
+python scripts/factory_drift.py --addons "<Interface/AddOns>" \
+    --canonical "<workspace>/QFXWidgets/QFXWidgets.lua"
+python scripts/factory_drift.py ... --json          # CI / release gate
+```
+
+How to read the report:
+
+| Column / section | Meaning |
+|---|---|
+| `toc NO` | the file exists but no `.toc` loads it — dead weight, delete it |
+| `API families` | copies sharing one method surface = one build; different sizes inside a family mean per-addon hand edits |
+| `canonical staleness` | the workspace file carries fewer symbols than a shipped copy: refresh the canonical copy first, then re-sync hosts |
+| `singleton winner` | predicted from dependency order then folder name; `risky=True` means equal VERSION with different bytes |
+
+Exit code `1` means drift, a version conflict, or a stale canonical file. Use it as a preflight,
+not as advice.
+
+### Rules
+
+- One canonical file, one hash. Change the canonical copy, bump `VERSION` when behaviour changes,
+  then copy it verbatim into every host and run the tool until it is clean.
+- Never hand-merge diverging copies, and never keep a per-host fork "for one line" — that line is
+  what turns one factory into five builds.
+- A copy that must differ (an appended namespace shim, a host-specific media path) is a fork:
+  document it in that host's README and accept that equal-version loads hide it.
+- When two hosts genuinely need different factory builds, give them different `VERSION` numbers
+  so the guard resolves deterministically instead of by load order.
+
+### Verification after a factory sync
+
+There is no runtime self-identification, so verify by eye on the surfaces the factory owns:
+
+1. Close button (texture vs mask fallback), section gradient bar, zebra stripes.
+2. Toggle slide, checkbox snap, slider thumb plus steppers, dropdown scroll and its 4px bar.
+3. `W:Confirm` geometry, menu clamping, tooltip text.
+4. Two locales, at 100% and 150% UI scale.
+
+A hybrid factory shows up as new capability (for example the close-button icon) next to old
+control sizing or a missing animation.
+
+### Upgrade regression checklist
+
+1. Run `factory_drift.py`; record the canonical sha256 and the family list.
+2. Refresh the canonical copy from the newest shipped build if the tool reports staleness.
+3. Copy the canonical file verbatim into every host; do not merge.
+4. Bump `VERSION` when behaviour or API changed; keep it unchanged for comment-only edits.
+5. Re-run the tool until every copy is `identical` and there are no conflicts.
+6. `/reload` in game and open each settings panel that embeds the factory.
+7. Walk the verification list above; check combat-blocked rows still dim and explain.
+8. Re-open a page after switching tabs; scroll position and `reserveBar` must still hold.
+9. Confirm the close button, quads and glyph icons render (no `SetTexture` fallback rectangles).
+10. Record the factory sha256 in the host changelog so the next drift is traceable.

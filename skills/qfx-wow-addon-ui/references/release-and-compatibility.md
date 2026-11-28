@@ -112,6 +112,7 @@ Use this when copying built addon files into the game or syncing a modified modu
 - Back up the files being overwritten to a local workspace folder first (for example `archive/<Addon>_client_backup_YYYYMMDD/`). Never place backups inside the game installation directory or inside `Interface/AddOns/` — those locations must stay clean so the game only sees loadable addon files, and wide `*.lua`/`*.bak` sweeps or addon managers can otherwise pick up stray files.
 - Sync only the files that actually changed; do not overwrite player-generated client files (companion-app config such as rule/config Lua files, SavedVariables, `.wtf` data) unless the task explicitly requires it.
 - When syncing an embedded `QFXWidgets.lua`, replace the whole file with the canonical copy; never merge diverging versions by hand.
+- After any factory sync, run `scripts/factory_drift.py` against the client tree: a clean run means every copy is byte-identical to the canonical file. Equal `VERSION` with different bytes is a conflict, not a compatibility win (see `qfxwidgets-factory.md` §12).
 - After copying, verify each synced file by hash against the release payload or source; report which files were synced and where the backup lives.
 - Update the installed `.toc` only when its contents (file list, interface version) changed; a version-line-only difference does not require touching the client copy.
 

@@ -1,14 +1,21 @@
 # QFX WoW Addon UI Skill
 
-Version: 1.28.0
+Version: 1.29.0
 
 This package contains one reusable agent skill, `qfx-wow-addon-ui`, for World of Warcraft addon UI design, architecture review, API-safe refactoring, and release packaging with QFX conventions. It works as a **Codex plugin** and as an **opencode skill** (or any agent that reads `SKILL.md` frontmatter).
 
 - `skills/qfx-wow-addon-ui/SKILL.md`
 - `skills/qfx-wow-addon-ui/references/*.md`
 - `skills/qfx-wow-addon-ui/references/api-index/*` (pinned API manifest + symbol index)
-- `skills/qfx-wow-addon-ui/scripts/*.py` (offline API lookup and diff tooling)
+- `skills/qfx-wow-addon-ui/scripts/*.py` (offline API lookup, UI lint, factory drift)
 - `skills/qfx-wow-addon-ui/assets/*` (official contact icons)
+
+## What v1.29.0 changes
+
+- Adds `scripts/ui_lint.py`: a Lua-aware linter that masks comments and string bodies while preserving offsets, so reported line numbers are real. Seven rules: hardcoded `SetSize`/`SetWidth`/`SetHeight` (with the matching `Theme`/`Skin` token suggested), hardcoded colours, inline font sizes, `SetBackdrop` on a panel, foreign option frameworks (`AceGUI`, `AceConfigDialog`, `InterfaceOptions_AddCategory`, `LibStub("AceGUI-3.0")`), Blizzard option templates inside `CreateFrame`, and unlocalised English plus hardcoded CJK text (colour-code escapes are stripped first, so a bare `|cff888888` prefix is not a finding). Panel scope by default, `--scope all`, `--json`, `--stats`, `--fail-on`, and `-- ui-lint: allow` suppression; a non-zero exit works as a release gate.
+- Adds `scripts/factory_drift.py`: identifies factory copies by sha256 and hashed public method surface rather than by `VERSION`, checks whether a `.toc` actually loads each copy, groups copies into API families, detects equal-version conflicts, reports a stale canonical file, and predicts the singleton winner (dependency order, then folder name). Text and `--json` output; exit code `1` fails the gate.
+- Documents the real singleton semantics in `references/qfxwidgets-factory.md` §12: equal versions are first-come-first-served and later copies only install capabilities, while a higher version re-runs its body over the shared table. Equal-version byte drift therefore produces a hybrid factory whose skin and capabilities come from different files — `VERSION` cannot identify a build. Adds the drift-identity rules and a ten-step upgrade regression checklist.
+- Wires both gates into the visual-standards section, the release checklist, and `references/release-and-compatibility.md`.
 
 ## What v1.28.0 changes
 

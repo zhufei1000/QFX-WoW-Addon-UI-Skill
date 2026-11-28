@@ -38,6 +38,7 @@ Prefer:
 QFXWidgets (`QFXWidgets.lua`, global `QFXWidgets` / `ns.QFXWidgets`) is the standard settings-control factory for QFX addons. Read `references/qfxwidgets-factory.md` before building or reviewing any settings row, page, editor, picker, or dialog.
 
 - Build rows with `W:DualRow` and the documented control cfgs (`toggle`, `slider`, `dropdown`, `segmented`, `button`, `buttonRow`, `color`, `colorMode`, `keybind`, `input`); use the extra controls (Tabs, TabPanel, CheckGrid, ColorGrid, SearchableDropdown, ListRows, ReorderList, Cog, ScrollPage, MultilineBox, Confirm, StatusRow, ResetRow) instead of new widget code.
+- For a standard addon settings main window, start with `W:AddonWindow(frame, { title, version, locale, repository })` (`ADDON_WINDOW_REVISION >= 1`), then build navigation/pages only inside its returned `content`. It owns the gradient perimeter, QFX logo/meteor, title/close, localized author/version and QQ/Discord/GitHub copy buttons; use `W:ValidateAddonWindow(frame)` in integration tests to catch omissions. Read the complete-window recipe at the start of `references/qfxwidgets-factory.md`; low-level chrome helpers remain for inner panels and specialized windows.
 - Use `W:BeginPage(owner)` / `W:EndPage()` around page rebuilds and `W:Refresh(owner)` / `W:RefreshPage(owner)` for updates; the factory re-reads every `getValue` and re-applies disabled states.
 - Drive combat safety with `blockInCombat` / `combatTooltip` and refresh on `PLAYER_REGEN_ENABLED`.
 - Keep hosts state-only: `getValue`/`setValue` closures call module APIs; no business logic and no DB writes inside the factory.
@@ -65,6 +66,7 @@ Follow the QFXWidgets token baseline so repeated work stays consistent. Read `re
 - Labels sit left and controls right-anchor; long labels ellipsize with `...` and show the full text on hover; numeric values right-align, text values left-align.
 - Dialog tiers: confirm `W:Confirm` at 360px standard width; clamp to screen and respect UI scale.
 - Preserve scroll position across tab switches and reopen (`page:ScrollTo(0)` only when a page switch should start at the top).
+- Finish a panel with `python scripts/ui_lint.py <addon-dir>`: a hardcoded size, colour or font size is a finding to fix, not a style choice. Suppress a deliberate exception with `-- ui-lint: allow` on that line.
 
 ### UI states and accessibility
 
@@ -197,6 +199,7 @@ Use the QFXWidgets slider anatomy: label on the left, track on the row, min labe
 Details: `references/release-and-compatibility.md`.
 
 - Before returning a release zip: TOC exists and references existing files; SavedVariables declared; libraries and media present; no sub-addons dropped; no debug files included; no changelog documents included (`CHANGELOG.md`, release notes, dev logs - QFX release zips never carry a changelog, it stays in the workspace/repo); version updated consistently; correct zip root; zip name is `<Addon>_<version>.zip`; all claimed locale files included.
+- Run both gates before zipping: `python scripts/ui_lint.py <addon-dir>` on the panels you touched, and `python scripts/factory_drift.py --addons "<Interface/AddOns>" --canonical "<workspace>/QFXWidgets/QFXWidgets.lua"` after syncing the factory. Exit `0` on both is the release condition; a stale canonical file or an equal-`VERSION` conflict blocks it.
 - Versions are three-part decimal integers `MAJOR.MINOR.PATCH`; `1.1.10` is newer than `1.1.9`. PATCH for fixes/polish/localization, MINOR for features/modules, MAJOR for rewrites or incompatible SavedVariables changes.
 - Before overwriting installed addon files in the game client, back up the replaced files to a local workspace folder (for example `archive/<Addon>_client_backup_YYYYMMDD/`). Never store backups inside the game installation (`_retail_/`, `_classic_/`, etc.) or inside `Interface/AddOns/`.
 - Do not overwrite player-generated client files (companion-app config files, SavedVariables) unless the task requires it; verify synced files by hash after copying.
@@ -244,6 +247,7 @@ When asked to update this skill:
 
 - Primary architecture: `references/qfx-ui-architecture.md`
 - QFXWidgets settings factory (controls, tokens, refresh, combat, media): `references/qfxwidgets-factory.md`
+- Run instead of eyeball: `scripts/ui_lint.py` (hardcoded size/colour/font, foreign option frameworks, hardcoded text) and `scripts/factory_drift.py` (singleton drift, canonical freshness). Both exit `1` on findings.
 - Modular scale tiers: `references/modular-addon-architecture.md`
 - Refresh, page cache, widget callbacks: `references/refresh-performance-rules.md`
 - Events, OnUpdate, dispatch, weak-table state: `references/event-onupdate-rules.md`
