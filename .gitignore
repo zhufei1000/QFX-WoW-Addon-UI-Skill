@@ -8,3 +8,5 @@ __MACOSX/
 *.bak
 __pycache__/
 *.pyc
+
+.agents/

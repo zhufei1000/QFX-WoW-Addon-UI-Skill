@@ -2,22 +2,22 @@
   "schema": 1,
   "client": "retail",
   "branch": "live",
-  "build": "12.1.5.70783",
-  "commit": "297d7aaaa736f346b3e036f38ee088eaf7f8c07f",
+  "build": "12.1.7.71263",
+  "commit": "7e9910727304619bf239e9ef67f8099200880a78",
   "repository": "https://github.com/Gethe/wow-ui-source",
-  "generated_at_utc": "2026-11-05T07:24:25+00:00",
+  "generated_at_utc": "2026-12-04T13:28:32+00:00",
   "scope": "All Lua documentation tables in Blizzard_APIDocumentationGenerated; not a complete runtime API inventory or proof of addon access.",
   "counts": {
     "callbacktype": 21,
-    "constants": 60,
-    "enumeration": 856,
-    "event": 1784,
-    "function": 4970,
-    "method": 1470,
+    "constants": 69,
+    "enumeration": 910,
+    "event": 1821,
+    "function": 5202,
+    "method": 1478,
     "precondition": 37,
-    "secret": 23,
-    "structure": 760,
-    "system": 622
+    "secret": 24,
+    "structure": 779,
+    "system": 649
   },
   "files": [
     {
@@ -37,8 +37,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/AccountConstantsDocumentation.lua",
-      "git_blob": "124880ebb41b740d1a86698eef73cfb6563ff77c",
-      "sha256": "76e2669132db5f1302adedf1a66292cb19b704e40459a9974b49043b30d324d4"
+      "git_blob": "a479ebf2be33dfc837049a58840c344b1d6a7c24",
+      "sha256": "22f666c427bafec7629b6729111e97546a6242d5f168340f199c8b049939f98b"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/AccountInfoDocumentation.lua",
@@ -62,8 +62,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ActionBarFrameDocumentation.lua",
-      "git_blob": "d3ddd5eed3b1d1b0efe997f0ff9e7ff6724265a8",
-      "sha256": "3e45f2a249d9094bd156daa5d1926f27b17de83c490d0587cf685bb23f109350"
+      "git_blob": "6d883189d537ff3caf845cd9654b65299dd2fa31",
+      "sha256": "11c6f14ed90633ccbdd93d23c861f93a17581e159b7bb27bc5da6e38cd9b46bc"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ActionBarSharedDocumentation.lua",
@@ -74,6 +74,11 @@
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ActionDocumentation.lua",
       "git_blob": "f0f7cddf9ca66a7e005bbfaa695b2f128e4ef381",
       "sha256": "55771647d1f8fdd07255d94fa10bc9913b9edcc37f9beae3192faf668b3b6fcc"
+    },
+    {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/AddOnConstantsDocumentation.lua",
+      "git_blob": "f87a6ed9be34cdf9f199b8626d4d14c8bae803ca",
+      "sha256": "784ede3513097bf8eba11ca17111ad11d52467ec0846e40b980b2db0c1e3de0c"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/AddOnProfilerConstantsDocumentation.lua",
@@ -87,8 +92,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/AddOnsDocumentation.lua",
-      "git_blob": "6c77f1966a830c92e5ad9766396c2d6b32144fd6",
-      "sha256": "8f63ed0b7b9e70092f12a584d2e9b570a3b84eefaa3c498b522f56c6a67904e6"
+      "git_blob": "30fe432a1813317e16eb07b278a283dfde1397f3",
+      "sha256": "8535c5ab5e2a2a4f2ad9e14a355a619d4e12fa2b975e28bda01da6eb6580db75"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/AdventureJournalDocumentation.lua",
@@ -112,8 +117,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/AppearanceSourceDocumentation.lua",
-      "git_blob": "1dbaf1e1d1be80e78a008e80ba7b77ba05ae264d",
-      "sha256": "e8a4aaeb1ffa567dc3490240b5911d2dfac8f2ec9c0fd13296657d92f68ae20c"
+      "git_blob": "5daf72994538743f83e5fc2b6d4bbf659d456998",
+      "sha256": "674ad43bec203bc82f654f637bdb402314e1fef9db2b5ccf0220eb1f7b102574"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ArdenwealdGardeningDocumentation.lua",
@@ -122,8 +127,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/AreaPoiInfoDocumentation.lua",
-      "git_blob": "933ab9a06229fa501402bd3b9b64cb7d375bc6da",
-      "sha256": "249786849deef611fc32be1c54de4be425fb29c0c2701318a540101484c24d17"
+      "git_blob": "e4b22f8d745aed667dff3aa423c5d974450ac6b5",
+      "sha256": "fdb1edcec82b268678de191dc42218d51e3a9d47a80c7b70d7c3025e512820ea"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ArrowCalloutConstantsDocumentation.lua",
@@ -152,13 +157,13 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/AuctionHouseDocumentation.lua",
-      "git_blob": "be435881532a9ebda13806aad5ef2b2feeeea34f",
-      "sha256": "88a03f9a1f999c7648cf89e9b66b04e83af904b09099f3a2f18d5b6ba66ab884"
+      "git_blob": "c883ab09b6fea653f2584f9ac6a3d8b1f464bca4",
+      "sha256": "195dc72ef2087390369f647bf8b79310f7bfa4198d7617b1bc935b55eb521b15"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/AuctionHouseEnumsDocumentation.lua",
-      "git_blob": "01ce7732849a8e992b8b739c9ed5f3043977acb5",
-      "sha256": "7ba96e85aba77f284f402a2169d6130eb0b3b16ce688a46e1deb3582f3c6a5ca"
+      "git_blob": "dfb8d85058c4b8ee1f9dfec93a67f02c4bcbf677",
+      "sha256": "9a8074b8c78d0296660cbf4c97ccb6b1f5240032fd45fc20be8c55c39ccad59e"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/AuraContainerSharedDocumentation.lua",
@@ -179,6 +184,11 @@
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/AutoCompleteSharedDocumentation.lua",
       "git_blob": "ac5b98c93e419846884f4c0fd569d7e4ff601105",
       "sha256": "a700d3e0e2ec883c2641e071899fc7ed3bce7301f46ea790068bea2fc3e551e6"
+    },
+    {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/AutoLootDocumentation.lua",
+      "git_blob": "74539883927af4b26f78e098b37c709962849413",
+      "sha256": "12d0a916b6d3976eb82e8f8f75616e26b6f609497859aa1fa0ebcefc8c8787a7"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/AzeriteConstantsDocumentation.lua",
@@ -212,13 +222,13 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/BagIndexConstantsDocumentation.lua",
-      "git_blob": "ac2c7ba23c01256ccc23544fbe2e239729b6ba5b",
-      "sha256": "3f7b1d910d10792d8f0eb0639d3282b5474d9c4be118f16f8786581ad0d41ac1"
+      "git_blob": "0cc0ad1323443b3ebe9e1a05834ab65adee282d5",
+      "sha256": "a79dae711666244af9636b0a89457d78a28af2a588f8791e5362cb6c361cf7a1"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/BankDocumentation.lua",
-      "git_blob": "07ec23c5eabef0fe7e3ac8d32d0e4a6d95b6f18e",
-      "sha256": "b6c7f74f4a522943d4a1671bd3e96873afbba3ec92063ffdd3c9b1ba0d3b8c20"
+      "git_blob": "dfea02294e13df7880c6be249d0099de9f55a13c",
+      "sha256": "2a2a8d8c2bcc0a7cebe2b8a37cc1828129a589f811f29c98569ecb0df2c9e904"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/BarberShopDocumentation.lua",
@@ -237,8 +247,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/BattleNetDocumentation.lua",
-      "git_blob": "8f86b49fb9b7a4a924400988b859bbd6728e21da",
-      "sha256": "4c418946440e07b5d8d80703d9c3a9166973158ba36866eaca3f593128cf5884"
+      "git_blob": "808a90fe3fe6f2da2362111dd38ee219db9f5614",
+      "sha256": "7bd5f965b57194d38ab0e36cc020bb8171b15b0dd55cbe2e1212829c25a80336"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/BattleNetSharedDocumentation.lua",
@@ -257,8 +267,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/BattlepayConstantsDocumentation.lua",
-      "git_blob": "0dd3477e4aadaf23836df94d8bf3f9b2d0edbfaa",
-      "sha256": "6042e1b04588d07eb982a1178d481d8c98154db39a4550259f588f7fb7bba0e2"
+      "git_blob": "52c3549e34097c9704a440fc1039dabb1940813d",
+      "sha256": "dbb1ad4d0cef9589d098d20bdb93dc0a4b62049f209cd3daba1c2e7f576167dd"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/BehavioralMessagingDocumentation.lua",
@@ -271,9 +281,14 @@
       "sha256": "067f98395b355835bad88074315fe05be4ae66500ace713427ba5a835a35eca8"
     },
     {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/BlizzCon2026Documentation.lua",
+      "git_blob": "25e55b3e1005cfe0439aeac673f39c4580b60863",
+      "sha256": "39c0c84c2062979819cf8c7333252709532bf85bf067b85c62c5c626397ea76a"
+    },
+    {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/Blizzard_APIDocumentationGenerated.toc",
-      "git_blob": "29b62e616771d6f0ee8392ef7e6868123fbde976",
-      "sha256": "73986e5ed8a9f618531a5868779870197e1805e51c7a7b7430a9f4ebe098c9bf"
+      "git_blob": "696fe3760a375e6c181247843a5a92d16bde9beb",
+      "sha256": "a2717d9968c6d6ad617d64bfd41eee09f42a800baa7c5dad1ba64cd2fbc37590"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/BountySharedDocumentation.lua",
@@ -287,8 +302,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/BuildDocumentation.lua",
-      "git_blob": "d2504efb85075852978d7f3fbca64787be25d268",
-      "sha256": "3ecce82ac9cfd7a5140b2278f753a55756cd961d39205745efe9aaf1609ffea6"
+      "git_blob": "0f4c8abaad341685d76c737bf988363bd960cc72",
+      "sha256": "8a2bf4fd739bf818c38684e6974677f0fae6942f64cd5d31c00d8d73da6a0af1"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ButtonStateDocumentation.lua",
@@ -297,13 +312,13 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/CVarDocumentation.lua",
-      "git_blob": "b71c94878c8dca929ed567a2112d66407d4a1328",
-      "sha256": "0f473d5e664130bf1068769034901076ea49b019d545912b23ce4ffafb989bb2"
+      "git_blob": "1469351e704fc57deb369ac6b6a0a152aaf389b1",
+      "sha256": "7e99fe35756236ecf6d723ff755edaefd7c41007ef53f58d48e2d2f6899296b1"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/CalendarConstantsDocumentation.lua",
-      "git_blob": "5d75f44b62b2004ac5dd3be30e0ec0e8bd312b24",
-      "sha256": "fe9441e1efeb2e275fbfa8ffbea1bc612b58673ea3a1afa1e561999336acf620"
+      "git_blob": "5170bfe936cfa8af7c9c3fbabe58d5612ad60bb2",
+      "sha256": "22d6d779a2cc22eedfa39a0555c92e80e5f19f7efcbc3f0d9328c929ab513765"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/CalendarDocumentation.lua",
@@ -317,18 +332,18 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/CameraDocumentation.lua",
-      "git_blob": "8c83a16032e78d78d04df863c6061cfa1ef5af5d",
-      "sha256": "eaba723983d0857089f92c0a113afc0324acf9c22f6b41251bc5d839cf453181"
+      "git_blob": "b15e55d4ddb97bd759815821ba3c581954948b4a",
+      "sha256": "37669eff2f36d362928c570be81c36f9872f168f3eead6b141d5046379aba9d3"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/CatalogShopConstantsDocumentation.lua",
-      "git_blob": "3966c54e6b735fa103945d5c8d45000af3bf11c7",
-      "sha256": "2a0d6ccb28b1d47b4c1161b3052023f58b5d7e861245c13018f8802822a67abe"
+      "git_blob": "55dc9a12c83c7b6470603837ecf1297e3f587695",
+      "sha256": "2032e5699b8e763da090c806501c88464f953e666897dc44f153bf9cb2590040"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/CatalogShopDocumentation.lua",
-      "git_blob": "390068c8cd158ab5fa212d9480ec242c5a8d95ad",
-      "sha256": "225994a9db4a41abefc4e1745dafb5c8aec82710eb5be39d776cee82f6d83ebe"
+      "git_blob": "a772346d0f2dff2a4470ff433d8c154d6605ab01",
+      "sha256": "94e94e843b5176bcd9edfac2368000b050fb9c24a8b512e3c8714cfe2cc4e8ba"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ChallengeModeInfoDocumentation.lua",
@@ -352,8 +367,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/CharacterServicesConstantsDocumentation.lua",
-      "git_blob": "9099390918cc5a73fb9906b3aa10b100549105cf",
-      "sha256": "2a930fb50dece19b4c48062cedf20a60adfbad8fdf92dc725a1d87aea668170a"
+      "git_blob": "b6f69bd31a9234a27ef5ed1a5ec5114d9b26e66e",
+      "sha256": "8d620fe653b3e7a71644ab4ae9f191fcf3e57f0c5fce8d7258615454964ea240"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ChatBubblesDocumentation.lua",
@@ -362,13 +377,13 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ChatConstantsDocumentation.lua",
-      "git_blob": "fdb111e11cc27cddda6e1b2471d2c36599fe93b6",
-      "sha256": "f6ef12e4d1d1a0e2c38fd033c34030b7f133d43e64b830e95290a41d94797db1"
+      "git_blob": "cb291842c723305574fab5783c6e69f0e66c26eb",
+      "sha256": "62d77f5c79ad082db0b6eb7210823bbfbe91829a1c1dda1fa94f49dc23f6b39a"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ChatInfoDocumentation.lua",
-      "git_blob": "2e3d0108ace702494034d057d57039dc16bf1b27",
-      "sha256": "7251bafdc9762362fbeb7326f3cbb42d629ad405a810acfa12cb5037f66264bb"
+      "git_blob": "0767f5042a47b9fd03621044cc94f26390e08e2b",
+      "sha256": "996cf3c4956d7d79716c082fa7bccf06e008fd191f108c85546f9fdec66e1a73"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ChatSharedDocumentation.lua",
@@ -422,8 +437,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ClientDocumentation.lua",
-      "git_blob": "c18288e83fe4c0864ea5c0f58c9ddd0aa2938311",
-      "sha256": "51de15ba5d5e0243d9a0920c7a00db5ee5dfdc5896044d3f95fa2de2276f20a2"
+      "git_blob": "5105403cdb3f643e40c245acac165bafde6d3e77",
+      "sha256": "0fcb4fe81b243137169973c10cec8b0237a61c370fd0b37315e4912d1e36d60a"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ClientSceneDocumentation.lua",
@@ -482,8 +497,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/CombatAudioAlertSharedDocumentation.lua",
-      "git_blob": "d0b7898cb124cceb9b88f1ddb36475dcf6ae5efe",
-      "sha256": "36c8343c18653369d58204b06b4e47201d02598f409b57f0e7e58a8607bc748c"
+      "git_blob": "6acb23cd9d82db55d41c1e32a2b37fa9bff8b813",
+      "sha256": "acb88c7ead9a6c68704a7c547b93ca714b3f55e5dceba35145ecda3723a39fb0"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/CombatLogConstantsDocumentation.lua",
@@ -592,8 +607,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/CooldownViewerDocumentation.lua",
-      "git_blob": "3332eccbe4ea083921c2e80b9ef83be49834339d",
-      "sha256": "4c8b5bbf4051efde65b4e062f39184ca9339c0e970759c733fa06103640d5503"
+      "git_blob": "f15e4ef611e1e9f441c1b95e7332882d72a79eb3",
+      "sha256": "249cd80bb2980dac8ee492ebd94a7f95582811437d65b4fed343422efbbd133f"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/CovenantCallingsConstantsDocumentation.lua",
@@ -652,8 +667,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/CurrencyConstantsDocumentation.lua",
-      "git_blob": "f6ac995b3b9a36033743771653424c071f83b233",
-      "sha256": "93ab4671c3f19a992816addb57477bc39095a1b6f41ed9199bea3ba556255940"
+      "git_blob": "ea56dcf184402c6550961f65dc78e9c6b18ce12f",
+      "sha256": "8934df2b03d88a2c05c75e28f7bb2be0c79741793e0f36a31e6d225709a9909c"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/CurrencyConstants_MainlineDocumentation.lua",
@@ -662,13 +677,13 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/CurrencyInfoDocumentation.lua",
-      "git_blob": "da1b31f9c6694bcc1beb25ae7d1df81907dc5944",
-      "sha256": "4469ef929c58223c45371876e4364478be0397578f72cc24415f31fa060b47a1"
+      "git_blob": "626445cc2ee93db5acc89ce19c1e301cbc22a947",
+      "sha256": "544214772fc6c77ddb68fffbdd6d07597c9d07e45955c5442ec1b84128f6f18e"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/CursorConstDocumentation.lua",
-      "git_blob": "88312c6efc915b952213f1881619eb415c8d8190",
-      "sha256": "a8576571378ffba53b59cebf019a75830da819a20db5a8991987bd1587133445"
+      "git_blob": "99e336c8522767e815a1c705c64f63495a953c58",
+      "sha256": "2beacc944f7ae89f1e1fa42ba469da3d9dd56eb18ba48d18783e3a58bd8ad4f9"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/CursorDocumentation.lua",
@@ -697,13 +712,13 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/DamageMeterDocumentation.lua",
-      "git_blob": "a2c91e624db922e9e43c7b9ef966daa3912ad0b2",
-      "sha256": "0cd8c6dab1618c88a8a460b983331132f9a844a8a6a8eaf5dbd3ad99249d211c"
+      "git_blob": "0dc002047efaf22300c2fe17bc80c892009ce7d2",
+      "sha256": "d214d0f97152f2ffb48b21d06f132ba67b0515c1d170c6008613700899467a67"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/DateAndTimeDocumentation.lua",
-      "git_blob": "e9e5b4a7bdba93547ec84a808444c455262002b0",
-      "sha256": "43e5b39185a7679f4ef3d7cafc5c5a473d708ef8d07a92fd52732f92dc87f143"
+      "git_blob": "08c595710d2edbbad4bf9afe8f7a3885d510e646",
+      "sha256": "f2a70c60474f7f5a208f001a7c8664763fe71690b460c8127786155a668f3a37"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/DeathAlertDocumentation.lua",
@@ -714,6 +729,11 @@
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/DeathInfoDocumentation.lua",
       "git_blob": "4fbbdcca339b58abc3d30a51a193aa656fa4b99a",
       "sha256": "2f7679bdecf2f458c48ddeb49c7dd2f2ba86ce28ce7cc2573224713bc8bedadd"
+    },
+    {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/DeathRecapConstantsDocumentation.lua",
+      "git_blob": "9c855027bb048eb398f8811da7c36de8bcd5ef69",
+      "sha256": "325b75ad4046d8bc716c964ccaef2c650e53c6f4e8395d27a981da8900d45ade"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/DeathRecapDocumentation.lua",
@@ -727,28 +747,33 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/DelvesConstantsDocumentation.lua",
-      "git_blob": "ec3d540ec8187520d2fdb3342a101b9835bbeddd",
-      "sha256": "d91dd80fe344eef7558e2df83cf55e5741be45776fd998ff672dff33b93ebdf9"
+      "git_blob": "b4dfed51793157ce49b9ec4fa25f4d3982d800b6",
+      "sha256": "b5da38524904be0dc5c5f1a4164f444643a5e5df61e1d2db6a78f410f457f488"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/DelvesUIDocumentation.lua",
-      "git_blob": "6aaeaba3fcb216314c9274e6633885310d466132",
-      "sha256": "86928fc08c34beddf5fc1e0ee1b4c0412d190844dcb6ff64dbe2119f6f4b030b"
+      "git_blob": "6fb285c441c9de478c64ffa303b8ea8f3d52856b",
+      "sha256": "574e0753a1ea9c4de7e98884e24033a6a183031b717c43dce6825d49ae40cc0e"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/DiscordConstantsDocumentation.lua",
-      "git_blob": "1b1cc75fc6715d6ec25b680b888af06931febdbc",
-      "sha256": "2f41f7bdad6632897f7e293f462cce1c85dffc61a4d2f4d4322f8db125092704"
+      "git_blob": "a3fa3522520ef31d97e80b9c7700426fed687cff",
+      "sha256": "e2d3f2f46f1a557540ee7aa32733d92074b167456641f7c9c17e228f75d07e1e"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/DiscordDocumentation.lua",
-      "git_blob": "327050517a8b0f71e7775b1350f321d5efcd8cdf",
-      "sha256": "3c16c31bf35e440603dfd4b7aa49765a1ed33c515d068386745892c6367671f8"
+      "git_blob": "c29c15ddb8b5693d332c5575c539b8d5d93db108",
+      "sha256": "c0fe38f7ff4a65899270e316922b76d18090f591bb6931892a43d2ac1db82bf6"
+    },
+    {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/DistrictConstantsDocumentation.lua",
+      "git_blob": "325e6ea6e862fe7b2eda20371016b499a2c23213",
+      "sha256": "03df6cf000c26f27cab273b5a3259eceda1b6a2be05dfb42d98d2a61751f0129"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/DuelInfoDocumentation.lua",
-      "git_blob": "02d101b82dabfcb8278e1245ec0ebeb3bf037ae5",
-      "sha256": "e14184eaf7922cb08e8c01125606d983da1cfe6d2eba4deb4cec660976efa3b8"
+      "git_blob": "6a10b4ea135bcbd88efb08aa89515086829c96b2",
+      "sha256": "5f7c1330b50e2a7981711ed1b66d6085fa9ac38b1bd2dbb937e5a90ce5acd2db"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/DungeonEncounterConstantsDocumentation.lua",
@@ -782,23 +807,18 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/EditModeManagerConstantsDocumentation.lua",
-      "git_blob": "7d77a96aa5109e3b2308e548f5354b0a1cfd05a2",
-      "sha256": "33f4d704782586df0473b91901fe777e3c43412aa0c1dec42ee9105d77ea5a53"
-    },
-    {
-      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/EditModeManagerConstants_MainlineDocumentation.lua",
-      "git_blob": "7b062481f887fef15e2e9419ea2fc23cb7a5e140",
-      "sha256": "d50a165e0eea952d0d7b4e3e2790bb99016dbc8bc3161e10856274efb9dfcee8"
+      "git_blob": "b885cfe9dd58c6542c8669c73cd5f18ceb3c7bff",
+      "sha256": "69a7950ee94c5374c2f2cf450003a98f99b737c22f8a255043375c31bb8c3490"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/EditModeManagerDocumentation.lua",
-      "git_blob": "a34a47f4bf7c49827fdec2410db418e4bf1c9c3e",
-      "sha256": "2cb9e960d6cb7259ca60a8550dabe686a38b3583d16b34aa7aba1032cb41c17b"
+      "git_blob": "dc84da78fbc16242847d4874c1fcb52ffe068dc1",
+      "sha256": "d72a86e0305ef52d491062501494c8fc58ed52a2693fae061cda57c45c5e297b"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/EncodingUtilConstantsDocumentation.lua",
-      "git_blob": "18b1e07536e62372d0ca1bf50dde7aea04e059cd",
-      "sha256": "f21f8ff7078a3ef9070d26d9104a1fa66730c3672ca6c377ab1e349f4e8530b8"
+      "git_blob": "fc86b2cdd8192cdb4b43220e412229cc02fcefd2",
+      "sha256": "48c6026803adadcf9461a5879d89fa47a26fa568a69b65b7660b06c0af1890d6"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/EncodingUtilDocumentation.lua",
@@ -877,8 +897,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ExpansionDocumentation.lua",
-      "git_blob": "71e08a7bac41816dc8a63ea7ff782cb86ad2d1af",
-      "sha256": "bc6340cb566fbda868f560a64dad8096b125f891ee49b5e43ee09090b810def8"
+      "git_blob": "627fdc5a29714b83e7924244898aa5e3937599b4",
+      "sha256": "a37461e90fa9ded067738363b8ccb45411e355db56f9d3249b09bd1ab484aabf"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ExpansionInfoDocumentation.lua",
@@ -902,8 +922,13 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ExternalEventURLDocumentation.lua",
-      "git_blob": "27133f48980b0b93f2ae6bc5e17e1d7a6f4ffc36",
-      "sha256": "d18f55cb2d4a4b51004615bae172c6d5699a8d92d9bb9a5db131e34ce6425dd2"
+      "git_blob": "058ae87e10cefdb1326771cfc613d9c68093c879",
+      "sha256": "b19c7e3dc159201016ed3ee766bfe9042ef4ed20ef6d694d77824d3d9f4e0c81"
+    },
+    {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/FlyoutDocumentation.lua",
+      "git_blob": "13f8d4fd4fafb6bedde6be741be3ff2d02af1d56",
+      "sha256": "db0344804e9ba14c97d8a346b6f8d8e5084e0d25f75f48f8930363e850d53445"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/FogOfWarDocumentation.lua",
@@ -917,8 +942,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ForbiddenAspectConstantsDocumentation.lua",
-      "git_blob": "627a9c24114a4a2939b1be47e1fbaaedd7879ac6",
-      "sha256": "5d00b7ca64bcd48423134bc36a7069ec898bad6895ffdb397391e05daa7e54ee"
+      "git_blob": "e3b7a2d1c19b874412442df4d6b666c919be8a9e",
+      "sha256": "74d3be7835b48d30ccd9c4ac0d0c7b88e188679342f8099095cb0faebfcb39e0"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/FrameAPIArchaeologyDigsiteDocumentation.lua",
@@ -942,8 +967,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/FrameAPICooldownDocumentation.lua",
-      "git_blob": "6d5dde57d7cc36efcdbd7ae96795c64d03d22e7f",
-      "sha256": "f4b117e888a1f7535dec1c720edaceef4b984e5d9c4af3be19c9cf499d757279"
+      "git_blob": "d80cbe2331f526e74bb4d4b79f6c54cdb77526d3",
+      "sha256": "ee67c76884225cbe9186de80137b8f250d3a96ab963952f84094c0dab7691563"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/FrameAPIDressUpModelDocumentation.lua",
@@ -957,8 +982,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/FrameAPIModelSceneFrameActorBaseDocumentation.lua",
-      "git_blob": "6d0430e9ee0b9cbe0afb6756f2db61a8ad7ba32d",
-      "sha256": "a4b3e38d4ea98e542e0999e49e96711f2583dbcd2db87d7ef98b0bdbbbd94a3d"
+      "git_blob": "184bb10b75ba5c51bd9810f2507a7bf04c055d1f",
+      "sha256": "326b134d15fc1e769f58714d81a25e2fd3e31f708d934467359258fcd4019581"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/FrameAPIModelSceneFrameActorDocumentation.lua",
@@ -1022,8 +1047,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/FriendListDocumentation.lua",
-      "git_blob": "4eabb093fb7099303e582c1b4a7088cdde3ffc19",
-      "sha256": "79ab7ff20b38dd4c9e094d30e7f9d14ba5eb754cca8ee747dfe4c96b96f9c9da"
+      "git_blob": "c3be134ae7021bff9685d75e2badd57d892e13ee",
+      "sha256": "1009b28bd100f734bb124e38389d9e9c8c034ecf05d5de32e261e803361c4c06"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/GARRISON_FOLLOWER_TYPEConstantsDocumentation.lua",
@@ -1051,29 +1076,44 @@
       "sha256": "a0b55773b091db911c0f992d4727ac47e62832a83154586931e18aabd1a4d2a2"
     },
     {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/GameModeExpBarUIDocumentation.lua",
+      "git_blob": "f979b9ad5a9a7c4a81ea8f60cfa356442eeb0780",
+      "sha256": "4c919ce697297d137814cc34540d3a0b3cb853d7db7c591db34b21234a98e118"
+    },
+    {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/GamePadConstDocumentation.lua",
       "git_blob": "0a882ab24116d7d91cdee51d772b50c256d0d3c4",
       "sha256": "82bb6642a8647b1fc2adef12644382df0d7746c4ae4e08adee4d72defd6a8fef"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/GamePadDocumentation.lua",
-      "git_blob": "742657d6da45115e71dc45b43e8fc0a2b447ecdb",
-      "sha256": "c356d4131e239d797823d7eead25c762a726b63a5851a6ebe6d40c60faba6cca"
+      "git_blob": "3aa7dc9f8e89ec4db4d86bbb3615179d13dc2861",
+      "sha256": "b42cbb4b4a10a2106c116126f7fe93acb652020b1affafcbec47533957519c35"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/GameRulesConstantsDocumentation.lua",
-      "git_blob": "1189de0c800e6270839c5eb027aae708a2942601",
-      "sha256": "d82367a9a16df6e7185b1a53c658b9f2f4bd2ae8cacc909ac3a610b50dfe1ed5"
+      "git_blob": "4fa757f09d8aa7b0b4b91b479e89ae3fcebcf163",
+      "sha256": "791042891f27a82df4fb766d4821a6778313efb1c3680a75473c1fc06c1be697"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/GameRulesDocumentation.lua",
-      "git_blob": "52fbe87d4ff0bf34d23c54f1049315c328d7405e",
-      "sha256": "002440ffd917054ec95ad12e0b7246e3319baa2caff17d19529efc4a8a43bbf7"
+      "git_blob": "578910881fe8b8912765845709207ec589d7e85b",
+      "sha256": "fdb174a470d9106ab9cc6af8686d07543d987e7102059cc46071890cc62854c4"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/GameUIDocumentation.lua",
       "git_blob": "c7faf70df864bcfaf48149ab93a72859ac954117",
       "sha256": "8231920e9f2299bf72449be245d78b36e97fbc71421bd47a2e98292bae296200"
+    },
+    {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/GamepadTargetingDocumentation.lua",
+      "git_blob": "122455addb1a680eb23718082fdd2c305d82090b",
+      "sha256": "6e70696aa7556b2d013e671da8b4d58dafc5fb5157e2d92fc844cb53a9531eec"
+    },
+    {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/GamepadUIDocumentation.lua",
+      "git_blob": "81135c24c135b6ee359601c041cbd5da68459cb3",
+      "sha256": "990f58e1fc2e0fc79032b7c620adec753158bf45acf4100ed498bb9fa83bf4b8"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/GarrisonConstantsDocumentation.lua",
@@ -1107,8 +1147,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/GossipConstantsDocumentation.lua",
-      "git_blob": "a8e242ed9cba7c4da75ce2a1feaaa018933dd8f2",
-      "sha256": "952eaca1f4015331a94cde03db734e59aa58295e23a6055e358456bae6e898f3"
+      "git_blob": "23610c19f8bd06b4a50037114aaa4734c94890e0",
+      "sha256": "877edc888454c3351ce35f7dfb4a602e66557dda37dbd5873f6e9e2743141b12"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/GossipInfoDocumentation.lua",
@@ -1127,13 +1167,13 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/GuildConstantsDocumentation.lua",
-      "git_blob": "cacb13e4990e0cac8b84e3ad56ab49d991fd3e11",
-      "sha256": "6f8dd139f76a1a9b4fa60ad1c308bf821defa7412a15066e3f972969def96609"
+      "git_blob": "9575c3de9aebef0c4fba9856aec107b59982ab0d",
+      "sha256": "740e7dea9dc73798a81183cb4f73abf3d5965ce5dfe85769c724a8587abdc109"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/GuildInfoDocumentation.lua",
-      "git_blob": "dd9190d015390329128f5933d7baf1fa283639cf",
-      "sha256": "ab361fb8397bb534ff5c0a6e98cd5cfe7cbbf1e6f66b45dc042ebaad13ed7e71"
+      "git_blob": "311103f57a2b43f56b9a366ede3cd6a6a09123eb",
+      "sha256": "ff45924dd00da1b96a6de71e50dc32ba273e3ce261d19b6251d4f2e339240439"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/GuildInfoSharedDocumentation.lua",
@@ -1142,8 +1182,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/HeirloomInfoDocumentation.lua",
-      "git_blob": "f513d14c693652f30ca6bf28728719af564f53bd",
-      "sha256": "9ad8f44ddcb0346089b67592955b1509c8b533f8e433d09cdd1ea80f792c84dd"
+      "git_blob": "ea998aa34ba5b6f70a7e311dbbeb78f9311e8466",
+      "sha256": "ae2f06d556bbbb2a49094baa6750e538b3a8ee84b9dbb5d9d9a8f6736842b993"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/HouseEditorUIDocumentation.lua",
@@ -1152,8 +1192,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/HouseExteriorConstantsDocumentation.lua",
-      "git_blob": "7c3ccfd3bd3e0ab9c9163488d96c423c460bc825",
-      "sha256": "98caad541fb0b1a2e488054d43ddef8cce4951c93bdb81063479bc9a9cbc770c"
+      "git_blob": "74b33dfe23edd1ec036ac092a41c77f885b45bf6",
+      "sha256": "af19f9a4642375f5ed16aae487f469b088bcf513cbd05a24ac5712a0c791fe52"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/HouseExteriorUIDocumentation.lua",
@@ -1277,18 +1317,23 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/InputConstantsDocumentation.lua",
-      "git_blob": "85288be6a38cd7f56c995a92d104972b89ab6bac",
-      "sha256": "c8840118e19a1143ae2842ec7edd9a5733ea43474a66014477b7847d9ece989f"
+      "git_blob": "8138c08c9f4cc3f86ff05f128f6362b64a69cbe2",
+      "sha256": "96e132e59feaab82ba3791713fa4426d6f878bc6849240859e1ff61e238f66b4"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/InputDocumentation.lua",
-      "git_blob": "7cb9b2c4cd07bc63f2c7f3002c560440c666d33e",
-      "sha256": "b3ddbcbc1f5aead47aa00ae76bf77f2b2bc6d39824bfe4cde9d78bce4446a041"
+      "git_blob": "209d437c109522c63a56d9575a28ecc59871c866",
+      "sha256": "f76559ffb2887d6f37f6bb9c6bc8689eb0cf73190c226f7c54413a7164c48c19"
+    },
+    {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/InputInterfaceStyleDocumentation.lua",
+      "git_blob": "2dbf5b4fc38b369e096a179dcec6c9586d924349",
+      "sha256": "dd1ccc99457e0792c13dc130affe85149ec4ee988921da447364b647f9943fb2"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/InstanceDocumentation.lua",
-      "git_blob": "2bee732e6de3c3ff6cf7aa70049bf3375956b8e3",
-      "sha256": "136d6554c346ce090324ac905e086a149a7b7f6a23193c03262a17a0ee85719f"
+      "git_blob": "f041ed5859b68c7ad7bcbe8fad3e1e71ce0d89b7",
+      "sha256": "02fcb810a0dc067ea608a3a31461d74d46ac7f5196397ee743294c46045985f5"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/InstanceEncounterDocumentation.lua",
@@ -1301,14 +1346,19 @@
       "sha256": "37b8964442787d815b6d2487e8b12bdefe43591cfc079c1dda2c0dce3b6e7ea6"
     },
     {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/InstanceRunSaveMgrConstantsDocumentation.lua",
+      "git_blob": "f2c4c73414378fb0c3c72fadc9a900b76a669fcd",
+      "sha256": "9d307534843f611c3b5fa11c210868f361a9a420af3ef7c8a91719003dd87d4f"
+    },
+    {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/InterfaceFileManifestDocumentation.lua",
       "git_blob": "09ba900f4f5ccc650799423b2785da2e7767c085",
       "sha256": "853852a0e4ded0c91a5c975312754d85bbf57bc63fadedbb597469ce80697dc2"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/IntlDocumentation.lua",
-      "git_blob": "d1dd337f2d59e3b877b10b7751629d48d8a1eb67",
-      "sha256": "fb99d7619d289f62ac47949f14f4820fb1add459ef1defa49dde836f812323e1"
+      "git_blob": "0d51b7fa170f28cd00e31263b8e18f59b4bf9406",
+      "sha256": "23ff1a79d6abbd2a35355a08ef2976fd861c51e71ecfaeb1bd5cab840e001ecc"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/IntlSharedTypesDocumentation.lua",
@@ -1332,8 +1382,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemConstantsDocumentation.lua",
-      "git_blob": "00ca64c3466081679757070025f689e14c4e50f3",
-      "sha256": "44d6a932466a19b62730cf8442ba5b8b0a98e2c45099b32fda20073d53281e18"
+      "git_blob": "1e423a0af1df9c04e6218b916615dab9a803eed5",
+      "sha256": "ae3b654c4d551234e97562552e6aeb9736672f2458945efe19645b387f4b092e"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemConstants_MainlineDocumentation.lua",
@@ -1347,8 +1397,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemDocumentation.lua",
-      "git_blob": "4955484268741dfe40991520d6c04edffb6d8d75",
-      "sha256": "56970512d088ad07f3a143bd5959789ced40546ad4f6992ee0824509fdcc10fb"
+      "git_blob": "2ca379d4976dc3254c1bf24c4754a60f684740e5",
+      "sha256": "59c5dd2f70757cdb9bc4511cb0fafe6287bbfb51d58a7389097dcbb485785af0"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ItemInteractionUIDocumentation.lua",
@@ -1382,23 +1432,38 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/KeyBindingsDocumentation.lua",
-      "git_blob": "1925378e3e3a2303bdce322ed0442f737b14cbec",
-      "sha256": "2e67cae3fe3c15e05efc936e1f411443bd2b934d87336d4af0128ab9a1886aaa"
+      "git_blob": "dae2bed99faf85631e49866f925034ced061d636",
+      "sha256": "96e2a7f8dcd0dd29a07c3e1c645a3a143df2bf77c278174eee01fb6c8f163bb6"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/LFGConstantsDocumentation.lua",
-      "git_blob": "a914c6200a991e0fa40b0e800c86d279c85cef08",
-      "sha256": "7d6bc405492fc6d2b3c5c702f98e5589f8f8e4fe11d988c48a36c1b78ea64de9"
+      "git_blob": "126bf8b4eec83afde3833fd8ff042c502f80eaa6",
+      "sha256": "aa13ba0facf9b354b8478c4db891134c106e91ec458f99d9ecad7a869c066d87"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/LFGInfoDocumentation.lua",
-      "git_blob": "d9fd0535c87234a0f98affae705c70818b88984b",
-      "sha256": "b10084b9bcdade75f07971ccb35627007d89b65fd757559bfc3ba8e08e42718a"
+      "git_blob": "b826969a42e6d72ca784b2e5000c5fb5eac599d7",
+      "sha256": "a5c8f969d67af201c3235245d1426eae8b8be0e43c3cb46df843e9ece59967a4"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/LFGListInfoDocumentation.lua",
-      "git_blob": "c17ae979fb77c7b03b8d315b0a4b22047073b09b",
-      "sha256": "e5113f4e7240607fc87002d7dc97b8e34936774c744919dee64be515950a6fa6"
+      "git_blob": "380c3ed3e73e94609dc2200cc267ff542537ac62",
+      "sha256": "474dd07caaf06c48a91bd483f09d67ff1c9090ba192bd754c51ba1c23e1362a2"
+    },
+    {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/LFGListRolesDocumentation.lua",
+      "git_blob": "36de52da6155ea5aa8e551bcb5aad3c884663049",
+      "sha256": "22db13b8d0af5eddd761e27d295171c49fa4857c5e7b83dbc11917ca542b30b2"
+    },
+    {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/LegacyConstantsDocumentation.lua",
+      "git_blob": "6e59a22ccf1263fa3f879b157c82a17cc2e53c71",
+      "sha256": "186294a792abb3eb32aa848453c3c5b6c5f380f9f007dc571ec61859230a17c9"
+    },
+    {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/LegacySystemDocumentation.lua",
+      "git_blob": "41b54c4a7b76c3568a40c072dd13c8ef8eb69df9",
+      "sha256": "3bc99199ea248535640d030848f249bf214db057e24c434d7dde2d7d5922c4f5"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/LegendaryCraftingDocumentation.lua",
@@ -1412,8 +1477,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/LevelConstantsDocumentation.lua",
-      "git_blob": "c32916f1f82d18bb0d0709b283721db1c21358e1",
-      "sha256": "d2d84a11debb24ab8a61df9aa61595c1b6e819ba307d02211db52433009ae15b"
+      "git_blob": "eea9435a45447e124d3ef15a3c7bcb49cb54da79",
+      "sha256": "bca63f9002da7806b9f8c4a63ff9ce44a3e62d29584f15071054441641e494d4"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/LevelLinkDocumentation.lua",
@@ -1442,8 +1507,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/LobbyMatchmakerInfoDocumentation.lua",
-      "git_blob": "3c3d5d460c68f4b6aceee627ea82e5025a2b0a6a",
-      "sha256": "2f22598242f56d955e2f4be07979045dcc38cad2478e71117facb3f7022abf85"
+      "git_blob": "2161fede8b5b45f599742994e420b84fd2578560",
+      "sha256": "8b3a4fd620ea7a82b669d7764b0cc1dc999f0e7f056306d91522b243d98c0661"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/LocaleDocumentation.lua",
@@ -1452,13 +1517,13 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/LocalizationDocumentation.lua",
-      "git_blob": "ee60a882dbba031a77c558df2ac14d75b563f939",
-      "sha256": "54367e286a5c703dc989499060bb2926b4987a1d009bceff216f1742ab6e15cd"
+      "git_blob": "322dc2114ca258a3878a0e2f034edbdbda0a3d24",
+      "sha256": "b7f0f9d1ec2ae94db98fd3d845a888af7b095e72f09e7b10f7136f0d89d35f99"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/LocalizationSharedDocumentation.lua",
-      "git_blob": "e8d0de92ca387741145ec431765168b3e30c20db",
-      "sha256": "69cfd97bf29327adc41873559aea70859913073882237ef73ff4f22bd3e6521c"
+      "git_blob": "5d85c90ef227e8a3d4d1f3cd82930e8ad7263f0f",
+      "sha256": "680cf086227a0d7fe291cf2cf0c57b0069b744c47c62ef3ed808c5027aa18420"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/LogConstantsDocumentation.lua",
@@ -1477,8 +1542,13 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/LootConstantsDocumentation.lua",
-      "git_blob": "3571f176f7c5b3f8f4efdbc8359a594657294026",
-      "sha256": "f7222c34586003aaa77e2af6582b76d9b4a6fdca7422ac83a48c10db552b77fc"
+      "git_blob": "663364b7157f54b8c340ba1155ea16c655646349",
+      "sha256": "952b41fab891e045f8fb899c34c47eda742429dc9efe73bb400f857d193d575e"
+    },
+    {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/LootConstants_MainlineDocumentation.lua",
+      "git_blob": "9f3600919089909da6cebf9ec11ba833bd3c74f4",
+      "sha256": "5998e1698310110a407ac96c564a4358dcfd89f11d3999c206a8a1e710a2cd8a"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/LootDocumentation.lua",
@@ -1486,9 +1556,14 @@
       "sha256": "09a2ad19fb155772d17c33fc0fea4cfb63f867ad96de4e1b9472d436b65cda01"
     },
     {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/LootFrameDocumentation.lua",
+      "git_blob": "19de0a661051c5ad88e7b2ddc0da8895444412d4",
+      "sha256": "fe959adee45c5c88aa81900acf049d70c5278a770e41c594ed90152a07f390eb"
+    },
+    {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/LootHistoryDocumentation.lua",
-      "git_blob": "cf6e04be9d7336e983f8958a1e954453dc0093aa",
-      "sha256": "4bf6c5db08d0da1bb868c6d090b7330b51169784fdacedbfc66a8a54f77b8b4e"
+      "git_blob": "5952de0eff750cc435fb1061c908d0c1da681ba8",
+      "sha256": "6bd69e988a14a80b9d61b5adf53893428aa3349b9115d45a15de87302fed0bf9"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/LootJournalDocumentation.lua",
@@ -1507,8 +1582,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/LossOfControlDocumentation.lua",
-      "git_blob": "bf519912bd794ff9059287ea274a495c202152f9",
-      "sha256": "6ed6bc9d488e96ee5818862d65181790c0a4f28dd9093cb22f7314232f28c489"
+      "git_blob": "511a06618a0b85015e0c5d19d50cde6f956d16a9",
+      "sha256": "edc1f19160987c0ad70790790b10cd352bc41a5ae3ca78dd1d6309b2c29cb85a"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/LuaColorCurveObjectAPIDocumentation.lua",
@@ -1552,8 +1627,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/LuaLocaleContextAPIDocumentation.lua",
-      "git_blob": "476d41e3a05c422a5a0066af6758050ae41391c6",
-      "sha256": "b4045a5dc766767cc01c622af0960ea8c80dd8ef225def695b488f77e65a695e"
+      "git_blob": "4f7bcbb6f417f6d38e287a1954b7f5f24825a172",
+      "sha256": "64c677f234c2d4dca0392209bfdf83e5a3a078d716e67751e8315e5e4c9960f5"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/LuaMathExtensionsDocumentation.lua",
@@ -1587,18 +1662,18 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/MailInfoDocumentation.lua",
-      "git_blob": "b695c1c5b6769da5167b3995e44ce56921290ac0",
-      "sha256": "31f7dd4a22380561b76fea1fbcc65a0ab49121a5b807fbccfd0474e902d47751"
+      "git_blob": "3966071e47613082e1cf116f4d06fce38b8b4ec1",
+      "sha256": "2e23e311c1c7c62dcf9fd3d6ebf72e5934ea7244da8e1277d973982be10623f0"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/MajorFactionsConstantsDocumentation.lua",
-      "git_blob": "b92a8c0b59a704a61c570c705fa55badbce6fd12",
-      "sha256": "405f8c578256ecd2b35dc27b3a1d5b26b7720a3ff416529ebb2e4ecaadd182a2"
+      "git_blob": "31dc3a98f12810c8010d06a42cd7532bcc8516e3",
+      "sha256": "125384b2ba20556db0ad114a67cf58ef733f3d8693ab8ec98e5932503141ed15"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/MajorFactionsDocumentation.lua",
-      "git_blob": "9318d10e8f0f2cd4a088ed0ff8cdba7f99d8f7d5",
-      "sha256": "db2a4cda24d13870d70f67493b0be30b9907cedd42f51320931864a28de7e069"
+      "git_blob": "930033ebe847166e26c10bc8752847cecc503bf4",
+      "sha256": "3ea3b1145ae75a64b85255c393edc81b2e40086ff58f7647e822b0ae40478dea"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/MapConstantsDocumentation.lua",
@@ -1621,24 +1696,29 @@
       "sha256": "29daae99cd5a7319f0c8484267aae51c43242e7c4aa878ad784e3174df38a390"
     },
     {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/MawBuffsDocumentation.lua",
+      "git_blob": "3a19a426c1efe3aa7b05fc6eae495dc816a21dce",
+      "sha256": "3b7f6bffc1a81079567d6f8d195aeab3cdc83143458755b04627a1751ada05c8"
+    },
+    {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/MerchantFrameDocumentation.lua",
       "git_blob": "1ec65dfdd66bc2d6bad8b1d903add9a844953551",
       "sha256": "c3d078c8b0667d63094a265f21480e270f9f2cdf75cdc4616f053b587b9847c1"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/MinimapConstantsDocumentation.lua",
-      "git_blob": "9f27b5604b98768819d41e29c1f7851816164c2f",
-      "sha256": "8e5bdef9349f5e2b9d960fe39c61c4357256b21484e49feee5f48955c2bd722e"
+      "git_blob": "b58c086d6c2c1b591756073711fc5ed80e4ec8bf",
+      "sha256": "f69dd3f7241ccb7d0deffd967bf8f9ca0e4af76faea5f85a2add3f6aa541ee1a"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/MinimapDocumentation.lua",
-      "git_blob": "04dd0ed59833d3e70fdb83c19757fd9221f95a65",
-      "sha256": "64e244af5149ad0e3c578fc4c07795c8bdc09a2e4014138236485acffffa6ebd"
+      "git_blob": "292ec377b7902764588f042a0cd21127994e22ac",
+      "sha256": "76c561d8e53a117888096a7efbee6c00dcabe9af092be9bd6d3e879d78483b7a"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/MinimapFrameAPIDocumentation.lua",
-      "git_blob": "cbe87128c55098a5933b73003b99b3ec60a58513",
-      "sha256": "21df06afa6a811b62cd489285cc1f2e08939e8e2871f0d3f7e282f00fab29a2b"
+      "git_blob": "452c64b91deb1b84e64776e2ded211fc2193c1d4",
+      "sha256": "ab1fff09e53b2120e47b13a54e941295782e910622412b67d42a26c07270a7d6"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/MirrorTimerDocumentation.lua",
@@ -1662,8 +1742,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/MountJournalDocumentation.lua",
-      "git_blob": "0d1b60c6e9a43d954c5de447979367216283174d",
-      "sha256": "8a1543d82c3272ed5c36a39b3bf6879b6a1e56290746647446ab7b76acb26a08"
+      "git_blob": "bdbc077e82744a4af22f13c8b65317e6d5b84daf",
+      "sha256": "2e9dd5ac0ce5c7370db17cbfb0f83a024c2bf8377131753c3341bb81d0baf46c"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/MovieDocumentation.lua",
@@ -1681,6 +1761,11 @@
       "sha256": "acede291e46445854b4bbad27e8bd825cf9fb758a0205bee41d77beb3c48d89e"
     },
     {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/NameGenConstantsDocumentation.lua",
+      "git_blob": "0ea85929c19aec27eb30474f7ae2db52c6a70cc3",
+      "sha256": "3f71a9239dbb214033993165d10c28dfa1367e8c14509e301adcf12c29a3557a"
+    },
+    {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/NamePlateConstantsDocumentation.lua",
       "git_blob": "1b19e282f2474213d0f5d3aab446280bfc9fbfcf",
       "sha256": "b372d7dfb773dd3c0926ad0aed21ae28e4222bc69f0bf354bde221bcc19e3fce"
@@ -1694,6 +1779,11 @@
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/NamePlateManagerDocumentation.lua",
       "git_blob": "f65e4d15c75aaa071a179a02012856476201d8e2",
       "sha256": "f578c27a202373b896ae15469e3800dafac55f7e1382ae5a0ab42bd253444c22"
+    },
+    {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/NameUtilDocumentation.lua",
+      "git_blob": "8aeee19b9b5e24bb59a3a448a0ba4d6311b6e03a",
+      "sha256": "bcf55a13a1896f27924715c0da45df888d8206386f313736300248ffedd79286"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/NeighborhoodInitiativeDocumentation.lua",
@@ -1737,8 +1827,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/PaperDollInfoDocumentation.lua",
-      "git_blob": "a68571d5c37fe3e404412f05b5c7926d6fbc1d86",
-      "sha256": "fd7cdfc02b316b56d71d484e09bf54dbfa66504a1025ae00c78d9245b56e04c0"
+      "git_blob": "43a402ade240fad49b2a0ef761e43d46ba3807cb",
+      "sha256": "ff7ec82e6fad2b12ce370b043bed4bc6508128ea3a9e7c6ae88b749579d4b776"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ParentalControlsDocumentation.lua",
@@ -1752,8 +1842,13 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoDocumentation.lua",
-      "git_blob": "cc72140499585c97572252528934a49923168907",
-      "sha256": "8bcc5fed8ddc03c06163da0bcd5a70fcc31afbdc53d21dbd3e9300ce7e3f89ef"
+      "git_blob": "7047490c9382a593dc74b329aa9050cabbfe0af9",
+      "sha256": "d78779c46e0f5e2606680b154250e9f6fc1f410635d3bc7570f83126b92dd6e8"
+    },
+    {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyInfoSystemStatusDocumentation.lua",
+      "git_blob": "2e14fe76d2d9157ced40fbbd756d21d536ccab04",
+      "sha256": "5d5e6beb65f8b00af3b476c3f1244e2f4904f44b3acdbf4dfc7ab04475219920"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/PartyPoseUIConstantsDocumentation.lua",
@@ -1787,8 +1882,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/PetBattleConstantsDocumentation.lua",
-      "git_blob": "ee4788d08164c1a0b86e53dba4784ae48959fe9d",
-      "sha256": "890a1022e2651fbbaab927579061579ed482bf764adba59e767261091350a84d"
+      "git_blob": "76faaacd51963fbd7528102a17e4486caa1d76de",
+      "sha256": "f356a542018a78290bc5a894dfe26b07f27d9579cd8854a8921c5329795f0919"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/PetBattlesDocumentation.lua",
@@ -1797,13 +1892,18 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/PetConstantsDocumentation.lua",
-      "git_blob": "8e1b9c7141edefa286ccdeaa1bd674bc87f231d8",
-      "sha256": "573795037ceb1e0c9cb0a042278cd7fe3da5f2d89cef8966f3e50aadeaeff403"
+      "git_blob": "e5d60e39b1432d9920991b739b4a3a462fa5e902",
+      "sha256": "67611d1726478251f0d9e5c82d6efbad3c2458fa2518d782e568783b9ade50bf"
+    },
+    {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/PetConstants_SharedDocumentation.lua",
+      "git_blob": "a21aca6d6b9bc3a24d43873d726a8da237dc85d2",
+      "sha256": "850fc352bac73e3d292580734e927f9724d6c2d8ab377668c39c7b417c92b6f3"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/PetInfoDocumentation.lua",
-      "git_blob": "eb5328c48263bada37616bc307a6d07a162f3ce8",
-      "sha256": "eeab5854a0e24b59b4c8f96942678ae81af8ebd2aa1e5beaf619ee88a4fb2d5d"
+      "git_blob": "261abb73b91496c5adf8910fd98561f3e183a911",
+      "sha256": "f6fd0e548fa15b7ff1d135215456c027f2e2f3fdeff7fbd3a8b9dbec0a154b04"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/PetJournalInfoDocumentation.lua",
@@ -1877,8 +1977,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/PlayerInfoDocumentation.lua",
-      "git_blob": "ab51b238ea0bc2f7561cd10a2a49e953b9e685de",
-      "sha256": "0e81c713ff82cdd0aba17d51228b47604c549264a021404be66f50e0806cfafc"
+      "git_blob": "2559a6f69c93d265d206f82ad3d1f94a26c3b8c9",
+      "sha256": "1b48d47177ec5957d0f04160a1ab12aafbbe89da4f142437e0a83e05d4b54311"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/PlayerInfoSharedDocumentation.lua",
@@ -1887,18 +1987,18 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/PlayerInteractionManagerConstantsDocumentation.lua",
-      "git_blob": "544844200a8b8688eb0ec00e32602b7057e460a9",
-      "sha256": "423e3d1c975e8f5fe1d420a3a43b119a583b304d36cfce372202ddbf909be5d0"
+      "git_blob": "9ded94edcf7122e33b60089f5660c2cd0328a081",
+      "sha256": "0821ae0f1ce9175fca9feea78abf0c8a337e999a126808d5e1c4fa3e108d8b75"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/PlayerInteractionManagerDocumentation.lua",
-      "git_blob": "6a58a991f0f28c42ab2644600a5df27e203927ab",
-      "sha256": "61f61faee405e89befcd7e81264817a633e496a97507b2682346c6c62020cb92"
+      "git_blob": "7deabfde262f29dcfb3683a905fe1eb84309baa3",
+      "sha256": "bf2531b3a1cf94f89dbe405fbe49606acaadbd5ebb74e9d7cd2df9d27b3adf78"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/PlayerLocationDocumentation.lua",
-      "git_blob": "d4a2e57f6b02e2791070e9f3f7dd71d516465455",
-      "sha256": "6233af13de7f5c8856566ab46cb6f28edd55ac68f6dc94af8da0031c504675d4"
+      "git_blob": "d30931f59f0dcd823951b00c53bcd2eefa90af16",
+      "sha256": "b234a70ac039d27fe480eb1bc56b8c6bc16f970287311ed21de85e30f2a7f33a"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/PlayerMentorshipConstantsDocumentation.lua",
@@ -1912,8 +2012,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/PlayerScriptDocumentation.lua",
-      "git_blob": "e00006d8dba2b9f61ea463604047460a8d502cc8",
-      "sha256": "1a559f191db6c5692807a4fa7ae95684967515820c573a0feeb9b16352ab4c9d"
+      "git_blob": "dcb36111392978878733eee3c5ccedd158fc4a5a",
+      "sha256": "c85a1b9e3fa48bdc9121cec9ad9386f6f0edf60aeb4c550e2464835e894d8487"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/PonyDocumentation.lua",
@@ -1932,8 +2032,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ProfessionConstantsDocumentation.lua",
-      "git_blob": "800f5f8dcc5e13d07d8f75fca369140a91c397ce",
-      "sha256": "217e2c713f1e76e016b30239256f6469e6569606ddbf59094492d43715681938"
+      "git_blob": "12aa54e66792092e0f2979dec69475316f9660ba",
+      "sha256": "1f8fc6331a15236a68a8a3311bf7e0558e4f89e40e5a97e78cc861e5938d6a00"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ProfessionSpecConstantsDocumentation.lua",
@@ -1957,13 +2057,13 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/PvpInfoDocumentation.lua",
-      "git_blob": "76d77283d3a4f158ce8b82d2513f0a850c94f153",
-      "sha256": "757773fbc010d49240c969b2144268404785c086c5184ddb5e2db8c0372f0c01"
+      "git_blob": "28e03c1a9a22c4246b6ed4c96b8f715f27df9ea3",
+      "sha256": "f03f2b9b6ebb4fa4be24ad8f1d078cd70e8a50dcb02713a707901b92237a216a"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/QuestConstantsDocumentation.lua",
-      "git_blob": "3b000a1d861224edb14c617549fcbb547b31abda",
-      "sha256": "7f8be9e448de7ea0a246d8bedbafe436f9b07e1e4af411ee0f67321215cccbb5"
+      "git_blob": "bcbce0021d23b0d5d9566cb8c9bca62de0091ddc",
+      "sha256": "d05cdcde3bbe12f69991941bfd5bc941b3aa93668122ffee74e75b6b72f46ac6"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/QuestConstants_MainlineDocumentation.lua",
@@ -1997,8 +2097,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/QuestLogDocumentation.lua",
-      "git_blob": "d249a9462cbd1dbd9c6f57b86a9e045fcf9a075f",
-      "sha256": "cf89f1aaf52aa891657fc4221d3aa8fd9e9d72884d377e7c5697ad11029f9fb0"
+      "git_blob": "587006566ca7de68deeb8fb044f8e3bcbc999931",
+      "sha256": "e637368f36d153f8b432455cfa247d0c67c84996dce8d591bc1eb4d1cd7bc098"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/QuestOfferDocumentation.lua",
@@ -2032,23 +2132,28 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/RaidLocksDocumentation.lua",
-      "git_blob": "b12b6820034a16778ac872b2e12d33c635e9a36f",
-      "sha256": "6f72db6987caf5d7a0a67ec5c122352ba8da7dcaab450dbd5a6685501869f45f"
+      "git_blob": "5ee1794809973f56b2feac8d2270ea0d08da20bd",
+      "sha256": "07cd3855e1bbd3db7c9d4cc051bddf6054e1f8ec89cc6214fe25e456069dbc4f"
+    },
+    {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/RaidMarkerConstantsDocumentation.lua",
+      "git_blob": "33d1c413d8c1d90b84c328f009dddcdd9d218672",
+      "sha256": "7a97f7e85ad21dadb550b2e80d5b007f638afdb80a2749c3a567457119005563"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/RaidMarkersDocumentation.lua",
-      "git_blob": "20d5d3e71c2ffdc1d6e0336e2ffa1ba9b3e85998",
-      "sha256": "f17ff35d689483fa54c254ffb729b0e25d7e3022b5179d9dc087a6f0ec4371d8"
+      "git_blob": "70f01983b6b644eabf75a43f6b17b13b6a621607",
+      "sha256": "f3375f723c1a2ba3a02872db3cfec4408f85b383fa192953179925adfc9fd464"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/RecentAlliesConstantsDocumentation.lua",
-      "git_blob": "3a60f1f478e82d77048b680f88842d773ae0139e",
-      "sha256": "577a58f871f9dd4d709ceb013d0df0e19c13ce7f9ea37f9666ee6a77ae2e6627"
+      "git_blob": "7c1d92f1f12795585597b1fe65720ed0256f3db9",
+      "sha256": "d45ca6071c456a4c9fabe97f7698fe25e3ff4f4eae52319e3aa766c4a689a740"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/RecentAlliesDocumentation.lua",
-      "git_blob": "af5def358c077eeb922e88f1125d544ea381ce3a",
-      "sha256": "ca81466c64eaa9b1047a74b0a90ab0ddbf0463ef685afc25f7f38e3e65ef9665"
+      "git_blob": "aa0fca82d9de1b7a4519aa6c479e4701cccc5a60",
+      "sha256": "dc1de4f8d1e921ff324bbe0d06109317e4e4e3fc508e5641a15f4f690ead7552"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/RecruitAFriendDocumentation.lua",
@@ -2131,6 +2236,11 @@
       "sha256": "9582550aa3a6900429d1c0494f4e79d8cbf77ab47ce632248eb3a8bdafa657af"
     },
     {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ScribeUIDocumentation.lua",
+      "git_blob": "36e630a52c711072acbdc007a706855d76d74d8d",
+      "sha256": "b508e0980d0c24d5d9c83f0c615208a10ccb70f3d900054818022861fe175523"
+    },
+    {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ScriptWarningsDocumentation.lua",
       "git_blob": "0b3df5c1fde2bc1dd335158a3f1a6d68ff3d503c",
       "sha256": "a66e4257e5f867e9da19a81d6b7d4d5ac21e808491d37883c29fe5773400bfa3"
@@ -2142,8 +2252,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SeasonInfoDocumentation.lua",
-      "git_blob": "6a856b3a2c9df7e427fddbc0a020873b5f250eec",
-      "sha256": "34802e2515edb2dbac3b1fab9d59dbf8a3ddaf5a71702ca0e5c3ecb669a345c2"
+      "git_blob": "0a99bc0b614d3a2a88344b9425e18c0a988878a6",
+      "sha256": "518a533898ef8392d2fda4e9ef41c9960285d3191415762b78c4e4f266bcd6f4"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SeasonsConstantsDocumentation.lua",
@@ -2162,8 +2272,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SecretAspectConstantsDocumentation.lua",
-      "git_blob": "5d0ddadd780d58aec193baf66f2112e653a3cf8c",
-      "sha256": "214a07f77b10677e7e1d4703751631785179755f6e766ee34b5b9b36b9b5977e"
+      "git_blob": "5f8710af628b4e3c61d5ab467ff89a05f98fe170",
+      "sha256": "8aa5a330cfa09a84ac5462ae76bd35370cc0b628ffb72447f394fd15658ec3e7"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SecretPredicateAPIDocumentation.lua",
@@ -2172,8 +2282,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SecretPredicatesDocumentation.lua",
-      "git_blob": "5d0c521ff1c04eb6b816341013e92ce5fa1e2ba1",
-      "sha256": "546ecda1e19d34a45fc54ec4b1cff6f9faee4c3fe1f4bb6f9bb0d3a8a48e3aa6"
+      "git_blob": "e8ad1e553b7c50e8212652d1d43609fb0cde5e82",
+      "sha256": "e4a053e9960da00099f46de2cff25c69d4cb11d051f7c05685d06866ed389815"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SecretWrapperConstantsDocumentation.lua",
@@ -2182,8 +2292,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SecureTransferDocumentation.lua",
-      "git_blob": "4532a910bfcbbd2dfc4e61ceb787ce329cd4ec3c",
-      "sha256": "413e5c4846f84a14c5127ea415fe9ba59506a7cb10e80dd1c0cee818a5f4e415"
+      "git_blob": "d7accf7b737e3a9c306e3471bda9d020f3b5643f",
+      "sha256": "a7255a89eb90ee31685e571b438c6977fe901ac7058681e0e54d2789f5c5582c"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SettingsUtilDocumentation.lua",
@@ -2207,8 +2317,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SharedTraitsDocumentation.lua",
-      "git_blob": "f4083e01b514fd071cd50d0e2607c60e409eb65f",
-      "sha256": "3c21bfadd372fb1d06048715f22ec977556bae742c56056f1e41d914541dac04"
+      "git_blob": "b414e94a8fe6acd48ea97c0928052c12c054162d",
+      "sha256": "6757fa202575c2362165b77bce6c1c81526a5c3f7a983294de3fc68db52f63db"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SharedTraitsEnumsDocumentation.lua",
@@ -2327,8 +2437,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SimpleFrameAPIDocumentation.lua",
-      "git_blob": "f0951c3f8a2556ac881434d33b687d8b9671ca1a",
-      "sha256": "c6275c78b80e584083000b19dff052cbbb7e1065bdcd0db4cf430c584a5c9430"
+      "git_blob": "07debf919e8b4d43087306d2eccfb8e18e8f2c82",
+      "sha256": "c00bc77ee27f8fd81ba8b8d1bfd85fbd0ad817b22457adbe5adca6876a1d604a"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SimpleFrameScriptObjectAPIDocumentation.lua",
@@ -2402,8 +2512,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SimpleScriptRegionAPIDocumentation.lua",
-      "git_blob": "f77b86089999d35950ce17d6ae62eace15f01f91",
-      "sha256": "34c57917b3c1e95a2f1054e3dbc6901222311b716322be31c78e62a119d37747"
+      "git_blob": "e244d9eba05238cd1260a10ce34a14d07f7a6ae9",
+      "sha256": "3718e5f81b99525819264d2f50e473080541d655978f88ca85582acc4073fd82"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SimpleScriptRegionResizingAPIDocumentation.lua",
@@ -2422,8 +2532,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SimpleStatusBarAPIDocumentation.lua",
-      "git_blob": "99dd0b3ad25e5bdf33bfeb9d694652b6badfeb90",
-      "sha256": "8a1adba0e8b921e31b3d537f5a24095a946bb69ea9014db134f2c175245265e0"
+      "git_blob": "e160f083882c860df062652caee1b4d385b5baff",
+      "sha256": "37354a4a1dce50463d670404cffb7fa87e24a9bb8a466b388b7e49b8946ccaa3"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SimpleStatusBarConstantsDocumentation.lua",
@@ -2447,8 +2557,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SkillInfoDocumentation.lua",
-      "git_blob": "5d79b07ca91006a24be353e5a07361ca1b8a9fb6",
-      "sha256": "a484dcc88450d49f4348f2b17bc85342e26475d8b02f5cdd76e8ecbdd7af2a3a"
+      "git_blob": "354f760d086f3cc6d5fe2f33967092d6cd22dc94",
+      "sha256": "5d7853c927bdf555c2b2679c31b8cfa0ef7f016ec88e1b0253bc86231bff4f7f"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SlashCommandDocumentation.lua",
@@ -2501,9 +2611,14 @@
       "sha256": "0872bde4963b06134b9bdc923800f9788dd3e8bea4d7e30b99beb08fd1c93821"
     },
     {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationConstantsDocumentation.lua",
+      "git_blob": "a5ef4c0cf394d3f8f519077303fbc9cf775702c2",
+      "sha256": "7767522cdf236f430984b740cd323052cbd93db5617d12c8ea6e6ce9723e6810"
+    },
+    {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationInfoDocumentation.lua",
-      "git_blob": "d5015ff58318d4a456244027da9f8fa147347c36",
-      "sha256": "69c8e4f16877108d942cc4102f7f9458786c405af93a9f60900b99088bb70f0d"
+      "git_blob": "537019fe3781d25bdf181ad79cd265bdacac5034",
+      "sha256": "19c7cb135202b93e303880e54d3cdc9ca197584e8b7ac8231bf3dd34aa8aa5b2"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SpecializationSharedDocumentation.lua",
@@ -2522,13 +2637,13 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellBookDocumentation.lua",
-      "git_blob": "c3c5a55b9073ccb2515be4056d2ba26644e0e20e",
-      "sha256": "3e8e59824108eb7ac4fbc6135e3f5ab55c05e7a3cb0406afd9b1f062b914b257"
+      "git_blob": "a7ed5b73985ddfa23d045e1bdbcc9713e9921a42",
+      "sha256": "509fabe6d33de10f7166dc71bfb853dc969803d86536acac0833d30b1d0f9179"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellConstantsDocumentation.lua",
-      "git_blob": "8d5df54dbe9cf0ff0bcd901e311a074a234a368a",
-      "sha256": "8e7b003134e18394cbcc27778b4fa45488a9e43c809ccd1c920fc6ff4ef339b9"
+      "git_blob": "483f04d818b72d6c1f9c3170bd3613ad85620907",
+      "sha256": "c37ff7ad329b8b58509b0966d2a4f4656eaae2805e7e2b827d603b7a2a8df9fd"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDiminishConstantsDocumentation.lua",
@@ -2542,8 +2657,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellDocumentation.lua",
-      "git_blob": "d927bfda89f697146dacc9df8cb68b5745232c25",
-      "sha256": "23f46ba2e134f5aa919fafaaaa0a6f18411b9bec24884923967f04ffe5e5d58d"
+      "git_blob": "38c9feef0083102719a14e4fb5c34672fc7ee8e1",
+      "sha256": "3059fe0fa5d316ed5ad3d055a328958265ff29739c875cc58ee5831c59efc0e1"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SpellIDDocumentation.lua",
@@ -2567,13 +2682,13 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/StableInfoDocumentation.lua",
-      "git_blob": "2822e41117b3869c5f4d868073353c26785490aa",
-      "sha256": "4b68a7ce74906379843c98de8a171632ffbba57868eba0cb26a257f5e20cfa8b"
+      "git_blob": "e80772eb31b82f0111343e52ba6a0a1c66fa0fca",
+      "sha256": "d5a4cdc0a7af875161b83876085615f025925447b54da033fadcc2055084af31"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/StorePublicUIDocumentation.lua",
-      "git_blob": "8e1ac97cb14a8649ec589188a69c34bed9b897b4",
-      "sha256": "aae5d8a3c3f5323102e36b8d2a16ef43c92bbe00f77d260e64c71283770080cc"
+      "git_blob": "7ed5f09747d13b9a819002e7ef1a88dc438f7451",
+      "sha256": "2ab66d02cfd826954c390f2c6d0ef2c69600c79e0a116c8a1b4224c520bb2532"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/StreamingDocumentation.lua",
@@ -2606,9 +2721,14 @@
       "sha256": "277df06498dc940b12d84834152345df4ac835755e99f45b93d3711c3c9135d4"
     },
     {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SwingTimerDocumentation.lua",
+      "git_blob": "153da5448efefa99a89062a433f358e74a928c9e",
+      "sha256": "8e4e9b2509541765c83bbefe24659b85c5cc0f6d894e7214be96d25d5c98a552"
+    },
+    {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SystemDocumentation.lua",
-      "git_blob": "d0c56b8b8c110480b4df55b6caa9690c56c44c6a",
-      "sha256": "1d94919b1810a9cb203590b79fc13b1f9a994d71ed65316636156a97bb6df1e2"
+      "git_blob": "e4e6c17d3490de25ca7363505fd2fe8fc3160387",
+      "sha256": "33e82b8b399070755ba9cb1f5954271f986c5f1eb1d80a3e1b7a295536af10c9"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/SystemTimeDocumentation.lua",
@@ -2637,8 +2757,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/TargetScriptDocumentation.lua",
-      "git_blob": "0503050547b7bf1bd240f41d6513334d0d0fa288",
-      "sha256": "f0d3706f0e19051134f92253048813dae05de9777bbc32b6ed6066f7c5b8ff6b"
+      "git_blob": "657cedb112010119e6a0c28e3a503f2a29c320fc",
+      "sha256": "cc815dc5449118e5f2ebc9f23bee4a80a269907759c3e21e9da878e2d0682ae1"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/TaxiMapDocumentation.lua",
@@ -2652,8 +2772,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/TextureUtilsDocumentation.lua",
-      "git_blob": "98490dfed139463441d7745f598c01c2c2d0d96a",
-      "sha256": "78c6540e66386cbc2b866cba0d7f13aa975a04fd21ffe6b12fbb78f8b6014442"
+      "git_blob": "4993c9741315cc77e0d6d901662d97005d4b916b",
+      "sha256": "a969d8774b4336b50a2bfd9aab5eb81be69a25497e8a80237b2c20c071aa7fb9"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ThreatDocumentation.lua",
@@ -2707,8 +2827,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/TooltipInfoDocumentation.lua",
-      "git_blob": "7e98596a9076671a19fb3c47d0cb58987c6e5151",
-      "sha256": "0c2184a4ba787a5fbd37646e0f297a6e79a3ac5f60ccbcd07dabcc8048e89718"
+      "git_blob": "eb6b4824a6f7e0106bcf39390e76cc9722ec4ab6",
+      "sha256": "8d3760ce5f02a730855630967a95e1086fb74cbd8150753cb08c662fffebcba4"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/TooltipInfoSharedDocumentation.lua",
@@ -2722,8 +2842,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/ToyBoxInfoDocumentation.lua",
-      "git_blob": "6ce2ea85a99a8dd9be9f1f94710d1c1324bf5b47",
-      "sha256": "10f838f4bc7ede5843373b1328dfc7f7c5be6e18ce576817072d9a6a4f4b9191"
+      "git_blob": "a4cf674a89e5c80b589741e9c6c6061e74aac2f0",
+      "sha256": "5d2ebd960b025ad0f55dbbfc29a3585737e07102e253ef073b552f234106f20b"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeInfoDocumentation.lua",
@@ -2732,8 +2852,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeSkillUIDocumentation.lua",
-      "git_blob": "88723be07b7cdc117e4d0381642a0f55770cf99b",
-      "sha256": "b1b886b0103d8293a390fdf15f139cf5dd657916574f02ef71e8ff32ae647118"
+      "git_blob": "a1a31106a1d600addccfbd27a559b69a4777f2ef",
+      "sha256": "f2342079e5ebfed2856eda7654972d3a53809e9ee0138e59e9f0dc37a53a251e"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/TradeSkillUITypesDocumentation.lua",
@@ -2741,9 +2861,14 @@
       "sha256": "c1fcec130e314052873d0246311f1a554141b0cf5ace55ea849ad8c7275be29b"
     },
     {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/TrainerConstantsDocumentation.lua",
+      "git_blob": "c730cf52990718e8d69eee28610f3da74c006679",
+      "sha256": "c837c30251e33128e1ccf36a3219c8904b4dec5891fd8eba4c75bbe77db93061"
+    },
+    {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/TrainerDocumentation.lua",
-      "git_blob": "88cbc65fcb92f9e8db75b062c90bea3a0c558164",
-      "sha256": "0a23d7e5600958cb78ab0b5bb6d01aaec6d36a5d1ba58a3cd3daef2eb2c7f3ac"
+      "git_blob": "7ebfa6fa70c76e0ffbdb30ae031bec7ea724b090",
+      "sha256": "8428e3ce0247031621cf029041f00a605895e991e96479b949c0fe3d5082eee2"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/TraitConfigDocumentation.lua",
@@ -2752,8 +2877,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/TraitConstantsDocumentation.lua",
-      "git_blob": "796d24334b91b31a2e64ede51ab833664639de19",
-      "sha256": "0fbe3f773a851585b5cc048bef46a3584452060fa472017b900c59a944accde9"
+      "git_blob": "5f0d41eb08d4e3a2866fddbc5f4a21c0e1ebf47a",
+      "sha256": "823c8e19143a56b0c17cd65f7bfaccb9cc3910c89431cce6e65e0888e7f012cd"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/TransformManipulatorConstantsDocumentation.lua",
@@ -2762,8 +2887,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/TransmogConstantsDocumentation.lua",
-      "git_blob": "8f4804ce6a4e845032c5fc8fc4a7b29c01160f3e",
-      "sha256": "42e269721076df4a83cbedb02194e12991f21ba40e1600fd3a0c077d74b55d7b"
+      "git_blob": "8ca7223f1c598dd62a7fc2b85374b82b696d87ed",
+      "sha256": "8acd1c28102c7408309f8abbf6f62f1d173ffe0053e81509ab157ddf2f7ef927"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/TransmogDocumentation.lua",
@@ -2772,23 +2897,23 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/TransmogItemsDocumentation.lua",
-      "git_blob": "c5324e4837a0fbc63f91e567d2535f666be875e1",
-      "sha256": "b9e91e503d303ed2a7ef154f9c32775bf07d6a8858e8380761c4f925544d4661"
+      "git_blob": "d8d1fe7bd8a5ec42797ad47076c0cc8f4534a485",
+      "sha256": "db908934049148ea5f2815994be115e3cf434ba7ce9c481533357dce6c9d0dee"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/TransmogOutfitConstantsDocumentation.lua",
-      "git_blob": "d7f636c55a49cd9e18faf913273db7fde0aa4728",
-      "sha256": "2dc8d687fa25b85f38f7e6ce1c6b4174e45b790032a3593e94fc80ceb7ad692f"
+      "git_blob": "f2f24f4961e8966b532ff6e20700e8195939742b",
+      "sha256": "06f41c723f70a268802e76de3bf738a0f6e3262a544bab6d10941ee4b8773d0d"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/TransmogOutfitInfoDocumentation.lua",
-      "git_blob": "2368626b80d50b3d6e9d39b1fd2c5bef26658392",
-      "sha256": "3df83ae27c1d5b564d36b6d5a69bb0a6eccbb8e5bbe0462c9cd810e45c11be7b"
+      "git_blob": "64bd426f9837a2f644f774ea6742770ed0cd9a6a",
+      "sha256": "77e93950ad8d109798959b29d3f84dfb9e16007e54a313c9d95305ec34fb8b97"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/TransmogSetsDocumentation.lua",
-      "git_blob": "c3b6fc2453a1283080aa973ebdae0c015a9867a1",
-      "sha256": "18eaf914a095b960d3f38e62efc9149c04584546d14145edbaf60cc6f9bb0b02"
+      "git_blob": "eaf3efe5bb74cd7d8f8c294f7ae110c8c1fb474e",
+      "sha256": "a446fd5c74aec49ca05e8191e6937b3e044081886483eaa676f0a8216d358a9e"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/TransmogSharedDocumentation.lua",
@@ -2797,8 +2922,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/TutorialDocumentation.lua",
-      "git_blob": "dd44a59b3c34d4b162afcb79af676e445fa53e4b",
-      "sha256": "bfe3eafd2c8372d21d8e1ea0a2bc29d41fe555efdb940681cdabb9d70fad0d46"
+      "git_blob": "4dca850cdeee892c5ff80dde889894ca39f126de",
+      "sha256": "18d375c71360f7172dbef23ddbd2d44c415108f291b0065d93097fbb85e17376"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/UIActionConstantsDocumentation.lua",
@@ -2832,8 +2957,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/UICovenantDisplayInfoConstantsDocumentation.lua",
-      "git_blob": "6226a4b132882f423e5139aba7005e706b501e3e",
-      "sha256": "0dac3f740a2497b336f0c9f510abfd17a86d9a4c3642d57aa53e9a46ecb9fac6"
+      "git_blob": "231d877c8ed2ca688e9de3659b75006043c2cfc1",
+      "sha256": "a0cf976e85d3903c7e00c43504f5503b06c2786ebe777cfc075b2485821f0583"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/UIEventToastConstantsDocumentation.lua",
@@ -2882,13 +3007,13 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/UIModelInfoDocumentation.lua",
-      "git_blob": "0bd5765d2fb5e911f78ae419cc67fe154d46ba50",
-      "sha256": "d2165d97c34342270186ab6fc6e77dc6050e2e281640f478dc698212afce4197"
+      "git_blob": "9b94f55aae236341ccb449fdd0c44585d4ae98c5",
+      "sha256": "73845089d6e8e05cff436012fa5e8639ce406c62eb305d9705986a5012742c29"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/UIModelInfoSharedDocumentation.lua",
-      "git_blob": "cf8c81b97aa7d6da36514c202b1051c1f2e3ac05",
-      "sha256": "b0fabdb1e8f767e64c39dd9f02ebaa2cd461c5d924c3e10571cd7fc73beb8f02"
+      "git_blob": "5a45a87f486896d61ce977e338762fa106e6d58c",
+      "sha256": "c9fce42acdae10e73561b07a56e5728ebc9935507e91de756c613acc79ac2fe6"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/UIModifiedInstanceDocumentation.lua",
@@ -2947,13 +3072,13 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitAuraConstantsDocumentation.lua",
-      "git_blob": "29e287ac4a7deab67887e4867d1ca70f5cc70ac4",
-      "sha256": "ebf2012d8f2dea61eb92d68ad844acbbc624b10b5579156bf45c1b8dfbdc0c0e"
+      "git_blob": "19319f9f7785cdaa0805c0cdc7ecc90d603bbd45",
+      "sha256": "9cbe8e8bb35a36eff93009c3afcec8067edd00b1113745394b4c02a7ca4ba5e1"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitAuraDocumentation.lua",
-      "git_blob": "16ed37f4a4d187e8656c8b85b07db943e70d774d",
-      "sha256": "c2d022fe1355c2d4b55762e19a9930339572b423917196789496763870e248bf"
+      "git_blob": "af0423d968b740d4141ae0c6338d2f1d691cd151",
+      "sha256": "2a4569760c00c2a22f216ce0b0f22fb89004b28ae870124d38f9922c7dc9d966"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitAuraSharedDocumentation.lua",
@@ -2967,8 +3092,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitDocumentation.lua",
-      "git_blob": "6fa1024ea0b4881edbd14ddf43508c6a99075340",
-      "sha256": "1ac4048d3d8acb63cd624c7be3c40e3149b6761b73a7d6bb271e3ace6af34c94"
+      "git_blob": "620b28ad0cc57c13501a196a42c37b8398703a84",
+      "sha256": "93004ac1b260127741471b7861360cdf7536afcb18d4c1db73b7259faa43e61c"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitHealPredictionCalculatorAPIDocumentation.lua",
@@ -2977,8 +3102,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitHealPredictionCalculatorSharedDocumentation.lua",
-      "git_blob": "821b84bd32f9a401d8f84d65a9cdd4040604ccbb",
-      "sha256": "523f52a673c5350f2e5a0a3b6cb835a6b7fd1615bd7e9aee9975377b26fcc2b9"
+      "git_blob": "c9760a11bbfcb96f9f061ba920c7c2ca3692a284",
+      "sha256": "c4a5d7094fecadb578213d2a4fdd9fb43eaa8e1de49ac4d73d7bda73cbe50f96"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitRoleDocumentation.lua",
@@ -3017,8 +3142,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/VideoDocumentation.lua",
-      "git_blob": "75f3e740d8a4c644b724bcfcd357aac5b52042fd",
-      "sha256": "5d4e52dd226ef58247405506e07cb8aefe46995b4b96b76665dbafeca45d0a78"
+      "git_blob": "2747a4dfa3302720dbc02f6ecd8161a0a0619021",
+      "sha256": "6a549181ed4a935c1ef2831d78323ae7d35503c9e2410e529e0e5af81e91bec2"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/VignetteConstantsDocumentation.lua",
@@ -3037,8 +3162,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/VoiceChatDocumentation.lua",
-      "git_blob": "a58028dde004986de63d673ff34d3d66c83e7e1b",
-      "sha256": "f3706ac09f7ff9a219858742a72e2b589846f62eb80ceb0b72e81803318594ba"
+      "git_blob": "9f2b4db488147975e54ac7d2e71be62193b1cbc6",
+      "sha256": "b9502ff07bf51c4a5bc066adfc6b2f35bca841365a2c2d88cd7c7f634d319e8e"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/WarCampaignDocumentation.lua",
@@ -3052,8 +3177,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/WarbandSceneInfoDocumentation.lua",
-      "git_blob": "d4e6970b11b15874c568ed4c4ae7545de7cb340e",
-      "sha256": "54dc6d31a70e7bc599435b0e90ce6a9181891e3031626547fcfe5a49efece0be"
+      "git_blob": "f7ac880509b931baedf9270a601792bffda5772c",
+      "sha256": "aa84c128a7157743386d1a80b47b8ea070a70cf5596fceb5aa8c9dfe3de4cdd6"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/WeatherConstantsDocumentation.lua",
@@ -3074,6 +3199,16 @@
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/WeeklyRewardsSharedDocumentation.lua",
       "git_blob": "e3b0c5456a312ffd7b2faacc0f14ec2d5f577b33",
       "sha256": "d33b9ceef3a5b7f0db611f7d1f040d8d99817730a5ae52ede7dc4483eba1c1a6"
+    },
+    {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/WoWHackAppearanceDocumentation.lua",
+      "git_blob": "9d6cbc0d4e498013716134b8d5c6261e25a98d25",
+      "sha256": "a0b072454cdeddeb507a0a37dae0542250dda928505d923b48e1a8373cf23f7c"
+    },
+    {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/WoWHackCharacterStatsDocumentation.lua",
+      "git_blob": "706386949c93f8b2c9d0fe25e6754f546d106eff",
+      "sha256": "85797aa26c4accafa51e1b8c38319b830a513bcff02b2dbb52e6fadc49ef22d7"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/WorldElapsedTimerConstantsDocumentation.lua",
@@ -3097,8 +3232,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/WowCSConstantsDocumentation.lua",
-      "git_blob": "83afafaf453a1c1282512c724697ef3a807016a9",
-      "sha256": "aab23b3d4a5fede47c8d755f884c1a570d90e3311edb4ab127a04823971fd123"
+      "git_blob": "0be2844bb1555cfd675f5962a156a5e1394be95b",
+      "sha256": "212f5a7c2bd08146affe9ed343a5b5d8bcec3cf6efd0e44f3eb07f33248820c2"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/WowEntitlementInfoDocumentation.lua",
@@ -3117,8 +3252,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/WowTokenUIDocumentation.lua",
-      "git_blob": "fa67354e4a713bdb975b0556025d625a361b0081",
-      "sha256": "f063f179248db9f53d906708f3603b63f028c820cc5783f5ac4091de74af71fa"
+      "git_blob": "7f810e08a46a255bf4577edaae13ba06b415b4a0",
+      "sha256": "5742977428e275256efc4c9892d48736f92fe323587e5b5f2a9200a6782d3a51"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/XMLUtilDocumentation.lua",
@@ -3136,5 +3271,5 @@
       "sha256": "c30336e1b943f638413be8fce068b197ebe6d56cff5c2f141368566eb5cfc621"
     }
   ],
-  "symbols_sha256": "93a6fd499c9250fe321ec47c7bb20f9b924b36d2bf89b2d3139d1cf2f6be25a7"
+  "symbols_sha256": "eb747c7aa352275c1a0563ab95e461e683b997db3400a5f923e9c1617d936f56"
 }

@@ -4,19 +4,21 @@ Use this reference whenever designing, reviewing, or modifying World of Warcraft
 
 ## Current verified baseline
 
-Last verified: **2026-11-05**.
+Last verified: **2026-12-04**.
 
-- Retail `live`: **12.1.5.70783** — verified Live snapshot; re-check the branch for future work.
-- Live HEAD: `297d7aaaa736f346b3e036f38ee088eaf7f8c07f`.
-- Retail `ptr`: **12.1.7.70740**, HEAD `e927c305f67ed6b3b460bc00d0c39055747b9119` — preview only; its additions are not Live APIs.
+- Retail `live`: **12.1.7.71263** (interface **120107**) — verified Live snapshot; re-check the branch for future work.
+- Live HEAD: `7e9910727304619bf239e9ef67f8099200880a78`.
+- Retail `ptr`: no newer preview verified in this pass; the previously recorded 12.1.7.70740 preview has since shipped as Live 12.1.7.71263, so do not treat old PTR notes as "not yet Live".
 - Retail `ptr2`: last recorded **12.1.5.70340** (2026-10-18; historical, not re-verified this pass).
-- WoW Forever `forever`: **1.60.1.70790** (interface **16001**), verified 2026-11-05 from the local `_forever_` client. Forever is a separate branch with its own generated docs; the bundled index does not cover it. It runs on the modern client and inherits the secret/taint model, but its API surface differs from Retail 12.1.5 (patch 1.60.1 documents 176 added and 10 removed globals versus 12.1.5). Detect it with `WOW_PROJECT_ID == WOW_PROJECT_CAMELOT` (18) or `16001 < select(4, GetBuildInfo()) < 20000`, never with the `standard` game type.
-- `live` **70448 → 70783** changes four generated documentation files and six contracts: `UNIT_COMBAT.amount` gains `SecretValue = true`; `C_Roleset.ApplyRolesetFilters` gains `HasRestrictions = true` and documents combat-lockdown blocking for tainted callers; `BNetGameAccountInfo` gains optional `subIcon`; three `C_Texture` title-icon functions gain an optional `subIcon` argument.
-- The previous **70391 → 70448** no-contract-delta result is historical. Do not extend the old Live/PTR2 equality claim to 70783; Unit restriction metadata has changed.
-- The bundled machine index covers **622 Lua documentation files / 10,603 records** from the pinned Live commit, with signatures, nested restriction metadata, source locations and checksums. Use `wow-api-lookup.md` and `scripts/wow_api.py` to query or refresh it; consult `wow-api-common-topics.md` for functional entry points.
+- WoW Forever `forever`: local `_forever_` client is now **1.60.1.71139** (interface **16001**), read from `.build.info` on 2026-12-04. Forever is a separate branch with its own generated docs; the bundled index does not cover it. It runs on the modern client and inherits the secret/taint model, but its API surface differs from Retail 12.1.7. Detect it with `WOW_PROJECT_ID == WOW_PROJECT_CAMELOT` (18) or `16001 < select(4, GetBuildInfo()) < 20000`, never with the `standard` game type.
+- `live` **70783 → 71263** is the largest delta in the 12.1 line: **added 416 / removed 29 / changed 203** records across 164 documentation files (10,503 → 10,990 symbols). Breaking removals, the new `Enum.SecretAspect.FrameStrata`, the `C_Intl` tightening, the protected region input scripts, and the Edit Mode enum renumbering are itemised in `wow-12.1.5-to-12.1.7-api-migration-zhCN.md` — read it before editing any 12.1.5-era code.
+- `live` **70448 → 70783** (previous step): four documentation files and six contracts; `UNIT_COMBAT.amount` gained `SecretValue = true`, `C_Roleset.ApplyRolesetFilters` gained `HasRestrictions = true` with combat-lockdown blocking for tainted callers, `BNetGameAccountInfo` gained optional `subIcon`, three `C_Texture` title-icon functions gained an optional `subIcon` argument. Still valid, now historical.
+- The bundled machine index covers **650 Lua documentation files / 10,990 records** from the pinned Live commit, with signatures, nested restriction metadata, source locations and checksums. Use `wow-api-lookup.md` and `scripts/wow_api.py` to query or refresh it; consult `wow-api-common-topics.md` for functional entry points.
 - The 12.1.5 APIs that earlier notes marked PTR2-only have **entered Live**; treat them as the
   formal contract, not as previews. `C_UnitAuras.GetRefreshCarryOverDuration` is the clearest
   example and is already used by shipping addons.
+- `[RegionalTextLocale]` is no longer PTR-only: Live 12.1.7 `Blizzard_LoadLocale/Blizzard_LoadLocale.toc`
+  loads its locale file with `[RegionalTextLocale]\LoadLocale.lua`.
 
 For the current Live verification matrix, read `wow-12.1.0-live-api-final-zhCN.md`.
 For historical 12.0.7 → 12.1 migration details and PTR build evolution, read `wow-12.0.7-to-12.1-api-migration-zhCN.md`.

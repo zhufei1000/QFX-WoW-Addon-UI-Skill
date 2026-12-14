@@ -1,7 +1,7 @@
 {
   "name": "qfx-wow-addon-ui-plugin",
-  "version": "1.29.0",
-  "description": "Reusable Codex skill for designing and refactoring World of Warcraft addon UIs and architectures using a primary scalable QFX design method inspired by EllesmereUI, with QFXWidgets factory controls (QFXUI skin), English-first multilingual layout sizing, pixel-level visual standards, trilingual typography rules, UI state and accessibility patterns, modular architecture, deferred options loading, page cache, widget refresh callbacks, central event dispatch, coalesced refresh, temporary OnUpdate, weak-table frame state, Plater/DandersFrames supplements, WoW 12.x API source-grounding rules, offline generated-API snapshots and contract diffs, and WoW Forever 1.60.1 (interface 16001) branch support.",
+  "version": "1.30.0",
+  "description": "Reusable Codex skill for designing and refactoring World of Warcraft addon UIs and architectures using a primary scalable QFX design method inspired by EllesmereUI, with QFXWidgets factory controls (QFXUI skin), English-first multilingual layout sizing, pixel-level visual standards, trilingual typography rules, UI state and accessibility patterns, modular architecture, deferred options loading, page cache, widget refresh callbacks, central event dispatch, coalesced refresh, temporary OnUpdate, weak-table frame state, Plater/DandersFrames supplements, WoW 12.x API source-grounding rules, offline generated-API snapshots and contract diffs, WoW Forever 1.60.1 (interface 16001) branch support, and release publishing linkage for NetEase DD and NewBeeBox.",
   "author": {
     "name": "zhufei1000"
   },
@@ -39,7 +39,8 @@
       "Use QFX WoW Addon UI to remove duplicate controls with the same effective function unless their scopes are clearly different.",
       "Use QFX WoW Addon UI to review this WoW add-on UI for layout drift, architecture drift, custom controls, localization gaps, taint risk, performance problems, and packaging completeness.",
       "Use QFX WoW Addon UI to fix this saved voice collection UI: selection, drag-out behavior, long sound picker, TTS test path, and large-list refresh performance.",
-      "Use QFX WoW Addon UI to prepare release notes and a package checklist for this QFX add-on."
+      "Use QFX WoW Addon UI to prepare release notes and a package checklist for this QFX add-on.",
+      "Use QFX WoW Addon UI to publish this QFX add-on release: package the zip, then update and run the NetEase DD and NewBeeBox publish configs, verify the read-back, and reset the configs."
     ]
   }
 }

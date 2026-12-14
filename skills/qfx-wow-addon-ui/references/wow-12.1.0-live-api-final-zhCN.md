@@ -1,16 +1,16 @@
-# WoW 12.1 当前 API 基线（Live 12.1.5.70783 / PTR 12.1.7.70740）
+# WoW 12.1 当前 API 基线（Live 12.1.7.71263）
 
-用于 Retail 12.1.5 正式服插件开发、兼容性审查，以及对 PTR / PTR2 后续 API 变化进行预警。
+用于 Retail 12.1.7 正式服插件开发与兼容性审查。文件名保留 12.1.0 的历史标签，内容跟随最新 Live。
 
-> 本文件严格区分 **Live 正式合同** 与 **PTR / PTR2 预警**。除非明确写明已进入 Live，否则 PTR / PTR2 API 不应直接作为正式服可用接口。
+> 本文件记录 **Live 正式合同**。PTR / PTR2 预警与历史对照单独标注；除非明确写明已进入 Live，否则不要把旧 PTR 结论当作正式服可用接口。
 
 ## 当前基线
 
-最后核实：**2026-11-05**。
+最后核实：**2026-12-04**。
 
-- Retail `live`：**12.1.5.70783**
-- Live HEAD：`297d7aaaa736f346b3e036f38ee088eaf7f8c07f`
-- Retail `ptr`：**12.1.7.70740**（预警分支；HEAD `e927c305f67ed6b3b460bc00d0c39055747b9119`；不能当作 Live API）
+- Retail `live`：**12.1.7.71263**（Interface **120107**）
+- Live HEAD：`7e9910727304619bf239e9ef67f8099200880a78`
+- Retail `ptr`：先前记录的 12.1.7.70740 预览已作为 Live 12.1.7.71263 上线；本次未核验更新的预览分支
 - Retail `ptr2`：最后记录 **12.1.5.70340**（2026-10-18；本次未重新核验，作历史对照）
 - PTR2 HEAD：`12380f8cdc541b7f0963f74cbe0874c21a857fbb`
 - `beta`：最后记录 12.0.1.66220（2026-10-18；本次未重新核验，不作为当前主参考）
@@ -18,24 +18,26 @@
 本次核验的 Gethe 分支：
 
 ```text
-live  = 12.1.5.70783
-ptr   = 12.1.7.70740
+live  = 12.1.7.71263   （上一基线 12.1.5.70783）
 ```
 
 关键判断：
 
-- Live 已正式进入 **12.1.5**；
-- Live **70448 → 70783** 的生成文档有 **4 个文件、6 条合同变化**，详见下节；旧的“无 API 变化”结论只适用于 **70391 → 70448**；
-- 旧的 Live 70448 / PTR2 70340 高风险 API 一致结论不应延伸到 70783，尤其 `UNIT_COMBAT.amount` 的 Secret 标记已改变；
-- 因此此前 69952 / 70077 阶段标记为 PTR2-only 的主要 12.1.5 API，现在应按 **Live 正式合同**处理。
+- Live 已正式进入 **12.1.7**（Interface 120107）；
+- Live **70783 → 71263** 的生成文档有 **164 个文件、416 条新增 / 29 条删除 / 203 条变更**，是本 12.1 线最大一次增量；逐类清单见 `wow-12.1.5-to-12.1.7-api-migration-zhCN.md`；
+- 12.1.7 新增 secret 面：`Enum.SecretAspect.FrameStrata`、`C_LossOfControl` 受限期返回、`C_Intl` 收紧为 `AllowedWhenUntainted`、`C_UnitAuras.GetUnitAuras` 的 unit 参数不再 `NeverSecret`；
+- 12.1.7 破坏性改名：`C_Minimap.ClearMinimapInsetInfo(id)`、`C_PaperDollInfo.CursorCanGoInSlot`、`C_SecureTransfer.GetMailReceiveInfo/GetMailSendInfo`、`C_TransmogOutfitInfo.GetOptionsForSlot/SetViewedOptionForSlot`、`PetConsts`→`PetConsts_Retail` 等；
+- Live **70448 → 70783** 的 4 文件 / 6 条合同变化仍是历史事实（`UNIT_COMBAT.amount` 已带 `SecretValue`），旧“无 API 变化”结论只适用于 70391 → 70448。
 
 ---
 
 # 1. 当前结论
 
-截至 **Live 12.1.5.70783**：
+截至 **Live 12.1.7.71263**：
 
 - 12.1 的 Aura 访问限制、Secret Predicate、Unit Identity Secret、Spell/Cooldown、TTS、CombatLog 与 ForbiddenAspect 基础规则继续有效；
+- 12.1.7 起 Frame 层叠（FrameStrata）进入 secret 体系，读取他人 frame 的 strata 再转发不再安全；
+- 12.1.7 起区域合成输入（`MouseDown` / `MouseUp` / `FocusEnter` / `FocusExit`）为受保护函数，受 `ForbiddenAspect.ScriptedInput` 限制；
 - `C_UnitAuras.GetRefreshCarryOverDuration(unit, auraInstanceID, spellID?)` 已进入 Live，可作为 Pandemic / Aura 刷新继承时间的正式接口；
 - `CooldownSetSpellFlags.SelectHighestLevelLinkedSpell = 4` 已进入 Live，CDM / CooldownViewer 解析器不能再默认只认基础 `spellID` 或 `linkedSpellIDs[1]`；
 - 全局 `GetArenaOpponentSpec(index)` 已进入 Live，但 `SecretReturns = true`，不能当普通 specializationID 做 Lua 比较、查表、缓存或自动决策；

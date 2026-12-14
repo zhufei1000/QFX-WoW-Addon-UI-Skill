@@ -1,6 +1,6 @@
 # QFX WoW Addon UI Skill
 
-Version: 1.29.0
+Version: 1.30.0
 
 This package contains one reusable agent skill, `qfx-wow-addon-ui`, for World of Warcraft addon UI design, architecture review, API-safe refactoring, and release packaging with QFX conventions. It works as a **Codex plugin** and as an **opencode skill** (or any agent that reads `SKILL.md` frontmatter).
 
@@ -9,6 +9,15 @@ This package contains one reusable agent skill, `qfx-wow-addon-ui`, for World of
 - `skills/qfx-wow-addon-ui/references/api-index/*` (pinned API manifest + symbol index)
 - `skills/qfx-wow-addon-ui/scripts/*.py` (offline API lookup, UI lint, factory drift)
 - `skills/qfx-wow-addon-ui/assets/*` (official contact icons)
+
+## What v1.30.0 changes
+
+- Adds `references/release-publishing-dd-newbeebox.md`: the **publish linkage** flow for 网易DD and 新手盒子. A CurseForge upload or GitHub Release alone is not a complete release — 网易DD has no CF auto-sync, and 新手盒子 only auto-syncs projects carrying a CurseForge tag (`cf_sync_status=1` + `t_curse_id>0`). Documents the `tools/dd_publish` and `tools/newbeebox_publish` entry points, `enabled` gating, independent read-back, `enabled` reset, run records, and the failure table.
+- Records the platform-vs-TOC distinction that causes most bad uploads: `plugin.game_versions` / `plugin.game_version_list` take **client build strings** (`12.1.7`, `v1.60`) read from `dd plugin game-versions` / `newbee plugin game-versions`, never `## Interface:` numbers; the DD `plugin versions` read-back is cached and the authoritative field is `dd plugin list`'s `version`.
+- Wires the rule into `SKILL.md` (packaging section, workflow step 15, reference loading guide) and adds 网易DD / 新手盒子 publishing to the skill description so a 发版 request matches.
+- Refreshes the API baseline to **Live 12.1.7.71263** (interface **120107**) and **Forever 1.60.1.71139**: re-pins `references/api-index/`, updates the 12.1.7 Live baseline file, and adds `references/wow-12.1.5-to-12.1.7-api-migration-zhCN.md` (build 70783 → 71263: breaking removals, secret aspects, new Edit Mode/voice/script API).
+- Documents 12.1.7 secret/taint changes: frame strata is a secret aspect (`Enum.SecretAspect.FrameStrata`), region `MouseDown`/`MouseUp`/`FocusEnter`/`FocusExit` are protected via `Enum.ForbiddenAspect.ScriptedInput`, and `C_Intl.*` / `LocaleContext` secret arguments tightened to `AllowedWhenUntainted`.
+- `[RegionalTextLocale]` is Live since 12.1.7.71263 (`Blizzard_LoadLocale` uses it), no longer PTR-only.
 
 ## What v1.29.0 changes
 
@@ -146,9 +155,9 @@ For current Retail 12.1 development, read:
 Current baseline:
 
 ```text
-Live:    12.1.5.70783
-PTR:     12.1.7.70740
-Forever: 1.60.1.70790 (interface 16001)
+Live:    12.1.7.71263   (interface 120107)
+PTR:     not re-verified this pass (the former 12.1.7.70740 preview shipped as Live 12.1.7.71263)
+Forever: 1.60.1.71139   (interface 16001)
 ```
 
 Rules:
@@ -248,6 +257,7 @@ The skill includes references for:
 - Secret-value / taint / ForbiddenAspect safety.
 - QFXWidgets factory contract, lazy factory loading, and the settings UI checklist.
 - Packaging, compatibility, SavedVariables migration, and modification traceability.
+- Publishing a release to 网易DD and 新手盒子 (`references/release-publishing-dd-newbeebox.md`).
 
 The authoritative current API file is:
 

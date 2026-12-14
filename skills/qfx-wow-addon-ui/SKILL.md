@@ -1,6 +1,6 @@
 ---
 name: qfx-wow-addon-ui
-description: Review, design, refactor, and package World of Warcraft addon UI, architecture, and API-safe Lua using QFX conventions. Use when working on WoW addons (Lua, .toc, SavedVariables, FrameXML), especially QFXWidgets-built settings panels (QFXUI skin), options pages, multilingual (English/Simplified Chinese/Traditional Chinese) layouts, EllesmereUI/Plater/DandersFrames-style modular architecture, combat lockdown, taint or secret-value safety, WoW 12.x (Midnight) API migration, WoW Forever 1.60.1 (interface 16001) support, and release packaging.
+description: Review, design, refactor, and package World of Warcraft addon UI, architecture, and API-safe Lua using QFX conventions. Use when working on WoW addons (Lua, .toc, SavedVariables, FrameXML), especially QFXWidgets-built settings panels (QFXUI skin), options pages, multilingual (English/Simplified Chinese/Traditional Chinese) layouts, EllesmereUI/Plater/DandersFrames-style modular architecture, combat lockdown, taint or secret-value safety, WoW 12.x (Midnight) API migration, WoW Forever 1.60.1 (interface 16001) support, release packaging, and publishing a release to 网易DD / 新手盒子 / CurseForge.
 license: MIT
 ---
 
@@ -107,20 +107,20 @@ If a setting touches protected frames or frames likely to become protected: save
 ## Client branches and interface versions
 
 One TOC can ship to several clients, but the interface number must match each of them or the addon
-is flagged out of date. Verified 2026-11-05:
+is flagged out of date. Verified 2026-12-04:
 
 | Client | Game type | Folder | Interface | Verified build |
 |---|---|---|---|---|
-| Retail / Midnight 12.1.5 | `standard` | `_retail_` | **120105** | 12.1.5.70783 |
-| WoW Forever 1.60.1 | `forever` (alias `camelot`) | `_forever_` | **16001** | 1.60.1.70790 |
-| Mists of Pandaria Classic 5.5.4 | `mists` | `_classic_` | 50504 | 5.5.4.70631 |
+| Retail / Midnight 12.1.7 | `standard` | `_retail_` | **120107** | 12.1.7.71263 |
+| WoW Forever 1.60.1 | `forever` (alias `camelot`) | `_forever_` | **16001** | 1.60.1.71139 |
+| Mists of Pandaria Classic 5.5.4 | `mists` | `_classic_` | 50504 | 5.5.4.71089 |
 | Classic Era 1.15.9 | `vanilla` | `_classic_era_` | 11509 | 1.15.9.70576 |
 | Titan Reforged (Wrath) | `wrath` | `_classic_titan_` | 38002 | 3.80.2.70522 |
 | TBC Anniversary 2.5.6 | `tbc` | `_anniversary_` | 20506 | 2.5.6.70577 |
 
 Rules:
 
-- Prefer one folder with a comma list — `## Interface: 120105, 16001, 50504, 11509` — over a separate TOC
+- Prefer one folder with a comma list — `## Interface: 120107, 16001, 50504, 11509` — over a separate TOC
   per game type.
 - Gate whole files instead of forking the manifest:
   `Retail\MidnightOnly.lua [AllowLoadGameType standard]`.
@@ -145,7 +145,7 @@ Rules:
 | `## LoadSavedVariablesFirst: 1` | load saved variables before any script file |
 | `[Bootstrap]` / `[LoadIntoEnvironment Global]` | 12.x load-phase control for LoadOnDemand addons |
 | `## AddonCompartmentFunc:` (+ `OnEnter` / `OnLeave`) | minimap addon compartment entry |
-| `[RegionalTextLocale]` | 12.1.7+ regional locale — PTR only, do not rely on it in Live |
+| `[RegionalTextLocale]` | 12.1.7+ regional locale — Live since 12.1.7.71263 (`Blizzard_LoadLocale` loads its locale file this way); still verify per-locale behavior before shipping |
 
 `AllowAddOnTableAccess`, `LoadFirst`, `EscalateErrorDuringLoad`, `SavedVariablesMachine`, and
 `UseSecureEnvironment` are restricted Blizzard-facing directives; do not use them in a third-party
@@ -153,9 +153,9 @@ addon.
 
 ## WoW 12.x API grounding and secret/taint safety
 
-Read `references/wow-12-api-source-rules.md` before writing or changing code that calls WoW APIs. The verified Live snapshot is **12.1.5.70783** (PTR preview: **12.1.7.70740**, checked 2026-11-05); read `references/wow-12.1.0-live-api-final-zhCN.md` for it (the file name kept its old 12.1.0 label, the content is 12.1.5). `references/wow-12.0.7-to-12.1-api-migration-zhCN.md` is a historical archive — use it for migration context only.
+Read `references/wow-12-api-source-rules.md` before writing or changing code that calls WoW APIs. The verified Live snapshot is **12.1.7.71263** (checked 2026-12-04); read `references/wow-12.1.0-live-api-final-zhCN.md` for it (the file name kept its old 12.1.0 label, the content is 12.1.7). `references/wow-12.1.5-to-12.1.7-api-migration-zhCN.md` records the 12.1.5 → 12.1.7 delta; `references/wow-12.0.7-to-12.1-api-migration-zhCN.md` is a historical archive — use both for migration context only.
 
-The bundled index covers Retail `live` only. **WoW Forever 1.60.1** (interface **16001**, `_forever_`, game type `forever` / `camelot`) is a separate branch; verify its APIs against 1.60.1 generated docs, never against the Retail 12.1.5 snapshot.
+The bundled index covers Retail `live` only. **WoW Forever 1.60.1** (interface **16001**, `_forever_`, game type `forever` / `camelot`) is a separate branch; verify its APIs against 1.60.1 generated docs, never against the Retail 12.1.7 snapshot.
 
 For exact signatures, events, structures, enums, widget methods, and restrictions, query the bundled snapshot with `python <skill-dir>/scripts/wow_api.py search <symbol> --exact`. Read `references/wow-api-lookup.md` for refresh/diff commands and `references/wow-api-common-topics.md` for everyday API topics. The index covers generated documentation, not every handwritten FrameXML API; never load the entire JSONL into context. Re-check the target branch before treating this snapshot as current.
 
@@ -168,6 +168,8 @@ For exact signatures, events, structures, enums, widget methods, and restriction
 - Detect secrets at runtime instead of discovering them through a failed operation: `issecretvalue`, `canaccessvalue`, `issecrettable`, `canaccesstable`, and gate behaviour up front with `C_Secrets.*` / `C_RestrictedActions.*`. Never `pcall` a restriction error to probe whether a call works.
 - Read addon metadata and load state through `C_AddOns` — `C_AddOns.GetAddOnMetadata(addon, "Version")`, `C_AddOns.IsAddOnLoaded`, `C_AddOns.LoadAddOn`, `C_AddOns.GetNumAddOns`, `C_AddOns.GetAddOnInfo`. The bare globals are deprecated or removed in 12.x; cache the version once at `ADDON_LOADED`.
 - If an error mentions `a secret boolean value`, `a secret number value`, or `execution tainted by`, treat it as a taint/secret issue, not a normal Lua type bug.
+- Since 12.1.7 frame strata is a secret aspect (`Enum.SecretAspect.FrameStrata`): `GetFrameStrata` can return a secret, `SetFrameStrata` accepts a secret only when the caller is untainted, and comparing/indexing a secret strata raises. Set literal strata strings from your own config instead of copying `strata`/`level` off Blizzard or other addons' frames.
+- Since 12.1.7 the region input scripts `MouseDown`/`MouseUp`/`FocusEnter`/`FocusExit` are protected and gated by `Enum.ForbiddenAspect.ScriptedInput`; UI automation in tests must drive real input, not synthesized region scripts. `C_Intl.*` / `LuaLocaleContextAPI` secret arguments also tightened from `AllowedWhenTainted` to `AllowedWhenUntainted`, so tainted addon code may no longer format or compare secret strings.
 
 Details: `references/wow-12-secret-value-taint.md`.
 
@@ -203,6 +205,7 @@ Details: `references/release-and-compatibility.md`.
 - Versions are three-part decimal integers `MAJOR.MINOR.PATCH`; `1.1.10` is newer than `1.1.9`. PATCH for fixes/polish/localization, MINOR for features/modules, MAJOR for rewrites or incompatible SavedVariables changes.
 - Before overwriting installed addon files in the game client, back up the replaced files to a local workspace folder (for example `archive/<Addon>_client_backup_YYYYMMDD/`). Never store backups inside the game installation (`_retail_/`, `_classic_/`, etc.) or inside `Interface/AddOns/`.
 - Do not overwrite player-generated client files (companion-app config files, SavedVariables) unless the task requires it; verify synced files by hash after copying.
+- A CurseForge upload or a GitHub Release is **not** a complete release. 网易DD has no CurseForge auto-sync, so every project with a DD entry must be published there separately; 新手盒子 only auto-syncs projects carrying a CurseForge tag (`cf_sync_status=1` + `t_curse_id>0`), and a project with no CF tag must be published there too. Platform "适配版本" values are client build strings (`12.1.7`, `v1.60`), never `## Interface:` numbers. Details and commands: `references/release-publishing-dd-newbeebox.md`.
 - Report changes with: files changed/added/deleted, TOC impact, SavedVariables impact, API or branch/build assumptions, risk level, rollback notes, and in-game test steps.
 
 ## Minimal-diff discipline
@@ -231,6 +234,7 @@ When asked to optimize an addon UI, architecture, or API usage:
 12. Check combat-lockdown and secret-value risks if the UI applies live settings.
 13. Package and report changes clearly.
 14. After changing addon files, check the game client's `Interface/AddOns/` for the addon folder: if it is installed, back up and sync the changed files immediately; if it is not installed, sync only when the user asks. See `references/release-and-compatibility.md`.
+15. When the request is a push/publish (推送发布、发版), the packaged zip is only step one: publish to 网易DD and 新手盒子 as well, or state per platform why it was skipped. Follow `references/release-publishing-dd-newbeebox.md` — update the config's `package`/`version`/build list, flip `enabled` to `true`, run `publish_all.py --target <name>`, verify the read-back independently, then set `enabled` back to `false` and record the result.
 
 When asked to update this skill:
 
@@ -267,8 +271,10 @@ When asked to update this skill:
 - Common API topics (bags, items, quests, maps, chat, settings, timers, widgets): `references/wow-api-common-topics.md`
 - Secret values and taint: `references/wow-12-secret-value-taint.md`
 - 12.0.7 → 12.1 PTR migration (historical archive): `references/wow-12.0.7-to-12.1-api-migration-zhCN.md`
-- Current 12.1.5 Live API baseline (file keeps the 12.1.0 name): `references/wow-12.1.0-live-api-final-zhCN.md`
+- 12.1.5 → 12.1.7 Live migration (Build 70783 → 71263; breaking removals, secret aspects, new Edit Mode/voice/script API): `references/wow-12.1.5-to-12.1.7-api-migration-zhCN.md`
+- Current 12.1.7 Live API baseline (file keeps the 12.1.0 name): `references/wow-12.1.0-live-api-final-zhCN.md`
 - Packaging, compatibility, SavedVariables, reporting: `references/release-and-compatibility.md`
+- Publishing to 网易DD and 新手盒子 (publish linkage, build strings, read-back, `enabled` reset): `references/release-publishing-dd-newbeebox.md`
 
 ## Output expectations
 

@@ -4,16 +4,20 @@ Use this reference when fixing Retail 12.x errors involving secret values, taint
 
 ## Current verified baseline
 
-Last verified: **2026-11-05**.
+Last verified: **2026-12-04**.
 
-- Retail `live`: **12.1.5.70783**.
-- Live HEAD: `297d7aaaa736f346b3e036f38ee088eaf7f8c07f`.
-- Retail `ptr`: **12.1.7.70740** — next-version preview only; its new secret-annotated APIs are not Live contracts.
-- WoW Forever **1.60.1.70790** (interface **16001**) runs on the modern client, so the same secret/taint model applies; verify each API's restriction metadata against the `forever` branch rather than the Retail 12.1.5 snapshot.
-- Since Live 70448, `UNIT_COMBAT` Payload field `amount` is marked `SecretValue = true`; inspecting only the event's top-level metadata misses this change. `C_Roleset.ApplyRolesetFilters` now has `HasRestrictions = true` and documents that tainted callers are blocked during combat lockdown. Saving a setting and deferring its protected apply remains necessary for affected features.
+- Retail `live`: **12.1.7.71263** (interface **120107**).
+- Live HEAD: `7e9910727304619bf239e9ef67f8099200880a78`.
+- Retail `ptr`: the previously recorded 12.1.7.70740 preview has shipped as Live 12.1.7.71263; no newer preview verified in this pass.
+- WoW Forever **1.60.1.71139** (interface **16001**) runs on the modern client, so the same secret/taint model applies; verify each API's restriction metadata against the `forever` branch rather than the Retail 12.1.7 snapshot.
+- **New in Live 12.1.7** — frame strata entered the secret model: `Enum.SecretAspect` gained `FrameStrata` (30 → 31), `SimpleFrameAPI:GetFrameStrata` returns `SecretReturnsForAspect = FrameStrata`, and `SimpleFrameAPI:SetFrameStrata` moved from `SecretArguments: NotAllowed` to `AllowedWhenUntainted` with `SecretArgumentsAddAspect = FrameStrata`. Never copy a strata value off another frame; set a literal from your own config and skip when `canaccessvalue` is false.
+- **New in Live 12.1.7** — `C_Intl.*` (18 functions) and `LuaLocaleContextAPI:*` (15 methods) moved from `SecretArguments: AllowedWhenTainted` to `AllowedWhenUntainted`: tainted addon code can no longer hand a secret to `FormatCurrency`, `FormatDate`, `CompareStrings`, `ParseNumber`, `SelectPlural`, `GetSortKey` and friends. Format non-secret values only.
+- **New in Live 12.1.7** — `C_LossOfControl.GetActiveLossOfControlData` gained `SecretWhenLossOfControlRestricted`; `GetActiveLossOfControlDataByUnit` changed from `SecretWhenLossOfControlInfoRestricted` to the same flag. `C_UnitAuras.GetUnitAuras` argument 0 lost `NeverSecret`, so a unit token may itself be secret.
+- **New in Live 12.1.7** — `SimpleScriptRegionAPI:MouseDown` / `MouseUp` / `FocusEnter` / `FocusExit` are protected and gated by `Enum.ForbiddenAspect.ScriptedInput`; `Enum.ForbiddenAspect` also gained `QueryTimerDuration`. Synthesized region input is not an addon capability; UI tests must drive real input.
+- Since Live 70448, `UNIT_COMBAT` Payload field `amount` is marked `SecretValue = true`; inspecting only the event's top-level metadata misses this change. `C_Roleset.ApplyRolesetFilters` has `HasRestrictions = true` and documents that tainted callers are blocked during combat lockdown. Saving a setting and deferring its protected apply remains necessary for affected features.
 - Use the machine index described in `wow-api-lookup.md` to inspect nested Payload / Fields / Returns metadata from the same pinned commit; a documentation snapshot does not replace in-game combat/taint testing.
-- The 12.1 aura/forbidden-object rules below remain the Live contract under 12.1.5; additions that
-  change them are tracked in `wow-12.1.0-live-api-final-zhCN.md`.
+- The 12.1 aura/forbidden-object rules below remain the Live contract under 12.1.7; the 12.1.5 → 12.1.7
+  delta is itemised in `wow-12.1.5-to-12.1.7-api-migration-zhCN.md`.
 
 For the current Live verification matrix, read `wow-12.1.0-live-api-final-zhCN.md`.
 For historical 12.0.7 → 12.1 migration context, read `wow-12.0.7-to-12.1-api-migration-zhCN.md`.
