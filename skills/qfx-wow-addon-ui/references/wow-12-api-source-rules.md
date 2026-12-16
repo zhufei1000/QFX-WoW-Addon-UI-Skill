@@ -4,16 +4,17 @@ Use this reference whenever designing, reviewing, or modifying World of Warcraft
 
 ## Current verified baseline
 
-Last verified: **2026-12-04**.
+Last verified: **2026-12-16** (Retail Live, Forever, PTR2).
 
-- Retail `live`: **12.1.7.71263** (interface **120107**) — verified Live snapshot; re-check the branch for future work.
-- Live HEAD: `7e9910727304619bf239e9ef67f8099200880a78`.
-- Retail `ptr`: no newer preview verified in this pass; the previously recorded 12.1.7.70740 preview has since shipped as Live 12.1.7.71263, so do not treat old PTR notes as "not yet Live".
-- Retail `ptr2`: last recorded **12.1.5.70340** (2026-10-18; historical, not re-verified this pass).
-- WoW Forever `forever`: local `_forever_` client is now **1.60.1.71139** (interface **16001**), read from `.build.info` on 2026-12-04. Forever is a separate branch with its own generated docs; the bundled index does not cover it. It runs on the modern client and inherits the secret/taint model, but its API surface differs from Retail 12.1.7. Detect it with `WOW_PROJECT_ID == WOW_PROJECT_CAMELOT` (18) or `16001 < select(4, GetBuildInfo()) < 20000`, never with the `standard` game type.
+- Retail Live: **12.1.7.71423** (interface 120107), HEAD `ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32`.
+- Retail PTR: **12.1.7.71238**, version only.
+- Retail PTR2: **12.2.0.71509**, preview only.
+- Forever: **1.60.1.71427** (interface 16001), separate bundled snapshot. Prefer `WOW_PROJECT_CAMELOT ~= nil and WOW_PROJECT_ID == WOW_PROJECT_CAMELOT`; if the constant is unavailable, use a verified exact interface (16001), not chained comparisons or speculative ranges.
+- `C_Navigation.GetDistance` now has `RequiresPlayerPositionAccess = true`; it may return no values when player position is restricted. Do not substitute zero or infer restricted position.
+- See `wow-api-2026-12-16-update.md` for full provenance and counts.
 - `live` **70783 → 71263** is the largest delta in the 12.1 line: **added 416 / removed 29 / changed 203** records across 164 documentation files (10,503 → 10,990 symbols). Breaking removals, the new `Enum.SecretAspect.FrameStrata`, the `C_Intl` tightening, the protected region input scripts, and the Edit Mode enum renumbering are itemised in `wow-12.1.5-to-12.1.7-api-migration-zhCN.md` — read it before editing any 12.1.5-era code.
 - `live` **70448 → 70783** (previous step): four documentation files and six contracts; `UNIT_COMBAT.amount` gained `SecretValue = true`, `C_Roleset.ApplyRolesetFilters` gained `HasRestrictions = true` with combat-lockdown blocking for tainted callers, `BNetGameAccountInfo` gained optional `subIcon`, three `C_Texture` title-icon functions gained an optional `subIcon` argument. Still valid, now historical.
-- The bundled machine index covers **650 Lua documentation files / 10,990 records** from the pinned Live commit, with signatures, nested restriction metadata, source locations and checksums. Use `wow-api-lookup.md` and `scripts/wow_api.py` to query or refresh it; consult `wow-api-common-topics.md` for functional entry points.
+- The bundled machine index covers **651 source files (including the TOC) / 10,992 records** from the pinned Live commit, with signatures, nested restriction metadata, source locations and checksums. Use `wow-api-lookup.md` and `scripts/wow_api.py` to query or refresh it; consult `wow-api-common-topics.md` for functional entry points.
 - The 12.1.5 APIs that earlier notes marked PTR2-only have **entered Live**; treat them as the
   formal contract, not as previews. `C_UnitAuras.GetRefreshCarryOverDuration` is the clearest
   example and is already used by shipping addons.
@@ -57,7 +58,7 @@ Recommended public references:
 
 ### Why generated API docs come first
 
-Wiki and PTR summaries can lag behind the actual extracted client build. Use generated docs from the exact target commit as the primary contract source. The bundled Live snapshot is **12.1.5.70783**, not a promise that the remote branch will stay at that version.
+Wiki and PTR summaries can lag behind the actual extracted client build. Use generated docs from the exact target commit as the primary contract source. The bundled Live snapshot is **12.1.7.71423**, not a promise that the remote branch will stay at that version.
 
 Therefore:
 

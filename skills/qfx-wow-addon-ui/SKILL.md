@@ -107,12 +107,12 @@ If a setting touches protected frames or frames likely to become protected: save
 ## Client branches and interface versions
 
 One TOC can ship to several clients, but the interface number must match each of them or the addon
-is flagged out of date. Verified 2026-12-04:
+is flagged out of date. Verified 2026-12-16 (Retail and Forever; other rows retain prior verification):
 
 | Client | Game type | Folder | Interface | Verified build |
 |---|---|---|---|---|
-| Retail / Midnight 12.1.7 | `standard` | `_retail_` | **120107** | 12.1.7.71263 |
-| WoW Forever 1.60.1 | `forever` (alias `camelot`) | `_forever_` | **16001** | 1.60.1.71139 |
+| Retail / Midnight 12.1.7 | `standard` | `_retail_` | **120107** | 12.1.7.71423 |
+| WoW Forever 1.60.1 | `forever` (alias `camelot`) | `_forever_` | **16001** | 1.60.1.71427 |
 | Mists of Pandaria Classic 5.5.4 | `mists` | `_classic_` | 50504 | 5.5.4.71089 |
 | Classic Era 1.15.9 | `vanilla` | `_classic_era_` | 11509 | 1.15.9.70576 |
 | Titan Reforged (Wrath) | `wrath` | `_classic_titan_` | 38002 | 3.80.2.70522 |
@@ -153,9 +153,9 @@ addon.
 
 ## WoW 12.x API grounding and secret/taint safety
 
-Read `references/wow-12-api-source-rules.md` before writing or changing code that calls WoW APIs. The verified Live snapshot is **12.1.7.71263** (checked 2026-12-04); read `references/wow-12.1.0-live-api-final-zhCN.md` for it (the file name kept its old 12.1.0 label, the content is 12.1.7). `references/wow-12.1.5-to-12.1.7-api-migration-zhCN.md` records the 12.1.5 → 12.1.7 delta; `references/wow-12.0.7-to-12.1-api-migration-zhCN.md` is a historical archive — use both for migration context only.
+Read `references/wow-12-api-source-rules.md` before writing or changing code that calls WoW APIs. The verified Live snapshot is **12.1.7.71423** (checked 2026-12-16); read `references/wow-12.1.0-live-api-final-zhCN.md` for it (the file name kept its old 12.1.0 label, the content is 12.1.7). `references/wow-12.1.5-to-12.1.7-api-migration-zhCN.md` records the 12.1.5 → 12.1.7 delta; `references/wow-12.0.7-to-12.1-api-migration-zhCN.md` is a historical archive — use both for migration context only.
 
-The bundled index covers Retail `live` only. **WoW Forever 1.60.1** (interface **16001**, `_forever_`, game type `forever` / `camelot`) is a separate branch; verify its APIs against 1.60.1 generated docs, never against the Retail 12.1.7 snapshot.
+Bundled indexes: Retail Live (default), Forever (`--client forever`), and Retail PTR2 12.2.0 preview (`--branch ptr2`). Verify exact client/build; never fall back to Retail for Forever. See `references/wow-api-2026-12-16-update.md`.
 
 For exact signatures, events, structures, enums, widget methods, and restrictions, query the bundled snapshot with `python <skill-dir>/scripts/wow_api.py search <symbol> --exact`. Read `references/wow-api-lookup.md` for refresh/diff commands and `references/wow-api-common-topics.md` for everyday API topics. The index covers generated documentation, not every handwritten FrameXML API; never load the entire JSONL into context. Re-check the target branch before treating this snapshot as current.
 

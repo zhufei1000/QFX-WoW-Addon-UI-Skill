@@ -2,10 +2,10 @@
   "schema": 1,
   "client": "retail",
   "branch": "live",
-  "build": "12.1.7.71263",
-  "commit": "7e9910727304619bf239e9ef67f8099200880a78",
+  "build": "12.1.7.71423",
+  "commit": "ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32",
   "repository": "https://github.com/Gethe/wow-ui-source",
-  "generated_at_utc": "2026-12-04T13:28:32+00:00",
+  "generated_at_utc": "2026-12-16T11:10:15+00:00",
   "scope": "All Lua documentation tables in Blizzard_APIDocumentationGenerated; not a complete runtime API inventory or proof of addon access.",
   "counts": {
     "callbacktype": 21,
@@ -14,10 +14,10 @@
     "event": 1821,
     "function": 5202,
     "method": 1478,
-    "precondition": 37,
+    "precondition": 38,
     "secret": 24,
     "structure": 779,
-    "system": 649
+    "system": 650
   },
   "files": [
     {
@@ -287,8 +287,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/Blizzard_APIDocumentationGenerated.toc",
-      "git_blob": "696fe3760a375e6c181247843a5a92d16bde9beb",
-      "sha256": "a2717d9968c6d6ad617d64bfd41eee09f42a800baa7c5dad1ba64cd2fbc37590"
+      "git_blob": "148b3ec40d927f354d41a2e67ffea2880955f11f",
+      "sha256": "9f84ba611b14a7f07cba4deffefa2c1139436a020cc44b4d1b44ec8182e386b9"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/BountySharedDocumentation.lua",
@@ -337,8 +337,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/CatalogShopConstantsDocumentation.lua",
-      "git_blob": "55dc9a12c83c7b6470603837ecf1297e3f587695",
-      "sha256": "2032e5699b8e763da090c806501c88464f953e666897dc44f153bf9cb2590040"
+      "git_blob": "c0b0bb191257db2bca481c54813a4fece1857eb5",
+      "sha256": "ed3c674a2194c30f2e645a297a63c02ebdc78d27ce135e0a03e24e55e18420ca"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/CatalogShopDocumentation.lua",
@@ -1307,8 +1307,8 @@
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/InGameNavigationDocumentation.lua",
-      "git_blob": "0422806b788cbd20757b47eeba38a30f3a54877f",
-      "sha256": "a654bf24a5b1eee74fee09e7531b13c36e6383bd85c03894f0345d832f2a01c7"
+      "git_blob": "a4ba5dfde383f3290d8121c6b4f61cab2aebd861",
+      "sha256": "5168b59a238b3d74c91db22f82da17c4400f851356c7dc7b1d29c1e53976d1a0"
     },
     {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/IncomingSummonDocumentation.lua",
@@ -3106,6 +3106,11 @@
       "sha256": "c4a5d7094fecadb578213d2a4fdd9fb43eaa8e1de49ac4d73d7bda73cbe50f96"
     },
     {
+      "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitPredicatesDocumentation.lua",
+      "git_blob": "1c595b0757e053fd591f489899bcee22b17aa14f",
+      "sha256": "1b2744d0e6e2af3511a7105e2d4ff38aae77278576d6e47bb4c8e7852a5722a1"
+    },
+    {
       "file": "Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitRoleDocumentation.lua",
       "git_blob": "142956b90f695a96cfe4d0f74363126b15c475fb",
       "sha256": "bb1a58e0f798c48191598bef2831f7d90285238382506ce117746bed15051cf4"
@@ -3271,5 +3276,5 @@
       "sha256": "c30336e1b943f638413be8fce068b197ebe6d56cff5c2f141368566eb5cfc621"
     }
   ],
-  "symbols_sha256": "eb747c7aa352275c1a0563ab95e461e683b997db3400a5f923e9c1617d936f56"
+  "symbols_sha256": "3a33f5bf45c780b5319d727947d9342c91decaa2b7a66fc8819ee106989b69ad"
 }

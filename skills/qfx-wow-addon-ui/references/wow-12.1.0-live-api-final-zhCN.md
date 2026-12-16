@@ -1,4 +1,4 @@
-# WoW 12.1 当前 API 基线（Live 12.1.7.71263）
+# WoW 12.1 当前 API 基线（Live 12.1.7.71423）
 
 用于 Retail 12.1.7 正式服插件开发与兼容性审查。文件名保留 12.1.0 的历史标签，内容跟随最新 Live。
 
@@ -6,19 +6,19 @@
 
 ## 当前基线
 
-最后核实：**2026-12-04**。
+最后核实：**2026-12-16**。
 
-- Retail `live`：**12.1.7.71263**（Interface **120107**）
-- Live HEAD：`7e9910727304619bf239e9ef67f8099200880a78`
-- Retail `ptr`：先前记录的 12.1.7.70740 预览已作为 Live 12.1.7.71263 上线；本次未核验更新的预览分支
-- Retail `ptr2`：最后记录 **12.1.5.70340**（2026-10-18；本次未重新核验，作历史对照）
+- Retail `live`：**12.1.7.71423**（Interface **120107**）
+- Live HEAD：`ff5f9e75ada8a1114ee161bf83b6ae7dcf80dd32`
+- Retail `ptr`：先前记录的 12.1.7.70740 预览已作为 Live 12.1.7.71263 上线；当前 PTR 12.1.7.71238（仅核验版本）
+- Retail `ptr2`：**12.2.0.71509**（独立预警索引）
 - PTR2 HEAD：`12380f8cdc541b7f0963f74cbe0874c21a857fbb`
 - `beta`：最后记录 12.0.1.66220（2026-10-18；本次未重新核验，不作为当前主参考）
 
 本次核验的 Gethe 分支：
 
 ```text
-live  = 12.1.7.71263   （上一基线 12.1.5.70783）
+live  = 12.1.7.71423   （上一基线 12.1.7.71263）
 ```
 
 关键判断：
@@ -52,7 +52,7 @@ live  = 12.1.7.71263   （上一基线 12.1.5.70783）
 Live 12.1.5.70783
 ```
 
-PTR2 的旧记录用于历史对照。**PTR 12.1.7.70740** 为当前已核验的预览分支；下方保留的 70424 七项预警是早期重点，不能视为新版 PTR 的完整差异。
+PTR2 的旧记录用于历史对照。**PTR 12.1.7.70740** 为历史预览分支；下方保留的 70424 七项预警是早期重点，不能视为新版 PTR 的完整差异。
 
 ### Live 70448 → 70783：生成文档合同变化
 
@@ -94,7 +94,7 @@ Gethe 的 Live 70448 提交只修改 `version.txt` 与 `Blizzard_UIPanels_Game/M
 6. `UnitIsInInteractRange(unit)`、`UnitHasLootInteraction(unit)`：用于交互距离状态和拾取交互状态判断；均有 `SecretArguments="AllowedWhenUntainted"`。
 7. `UnitHasEffectivelyTankAura(unit?)`：查看有效坦克 Aura 状态，带 `SecretWhenUnitIdentityRestricted=true` 和 `SecretArguments="AllowedWhenUntainted"`，不可据此绕过 unit identity 限制。
 
-以上为 **12.1.7 PTR 70424 阶段**保留的七项重点预警，不是 70740 的完整新增清单。当前正式服以 Live 70783 为准。相关来源：
+以上为 **12.1.7 PTR 70424 阶段**保留的七项重点预警，不是 70740 的完整新增清单。历史记录以当时的 Live 70783 为准。相关来源：
 - `Gethe/wow-ui-source` `ptr/Interface/AddOns/Blizzard_APIDocumentationGenerated/CooldownViewerDocumentation.lua`
 - `ActionBarFrameDocumentation.lua`、`SpellDocumentation.lua`、`SpellBookDocumentation.lua`、`UnitDocumentation.lua`
 
@@ -1099,8 +1099,8 @@ ConditionalSecret = true
 从现在起：
 
 - Retail 正式开发以本次核验的 `live` **12.1.5.70783** 快照为基线；后续任务仍需核对目标分支；
-- `ptr` **12.1.7.70740** 为本次核验的预警来源；其新增内容未经 Live 确认前不能直接用于正式服；
-- `ptr2` **12.1.5.70340** 是上次记录的历史对照，不继续声称它与 Live 70783 合同一致；
+- `ptr` **12.1.7.70740** 为历史预警来源；其新增内容未经 Live 确认前不能直接用于正式服；
+- `ptr2` **12.1.5.70340** 是历史对照，不继续声称它与 Live 70783 合同一致；
 - 旧文档中 69952 / 70077 的 PTR2-only 结论已经转为 Live 正式合同；
 - 如果 `live` 或 `ptr2` build 继续增加，必须重新比较 `Blizzard_APIDocumentationGenerated`，不能只看版本号；
 - 不要用 build number 写业务 feature flag，build 只作为文档 provenance；
@@ -1116,4 +1116,8 @@ ConditionalSecret = true
 - `wow-api-lookup.md`：完整生成文档索引的离线检索、固定快照与合同差异工具。
 - `wow-api-common-topics.md`：常用功能领域的 API 入口与开发要点。
 
-**当前核验快照为 Live 12.1.5.70783；70448 → 70783 有 6 条生成文档合同变化，其中 UNIT_COMBAT.amount 的 Secret 标记和 Roleset 战斗限制需要优先检查。PTR 12.1.7.70740 单独用于预警。精确签名、事件字段与限制请查询同提交机器索引，并结合 FrameXML 和游戏内行为验证。**
+**历史核验快照为 Live 12.1.5.70783；70448 → 70783 有 6 条生成文档合同变化，其中 UNIT_COMBAT.amount 的 Secret 标记和 Roleset 战斗限制需要优先检查。PTR 12.1.7.70740 单独用于预警。精确签名、事件字段与限制请查询同提交机器索引，并结合 FrameXML 和游戏内行为验证。**
+
+## 2026-12-16 current baseline
+
+Live 12.1.7.71423 replaces 71263. PTR2 12.2.0.71509 is preview only. See `wow-api-2026-12-16-update.md` for the latest delta.

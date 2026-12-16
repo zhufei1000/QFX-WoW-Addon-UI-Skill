@@ -4,12 +4,12 @@ Use this reference when fixing Retail 12.x errors involving secret values, taint
 
 ## Current verified baseline
 
-Last verified: **2026-12-04**.
+Last verified: **2026-12-16**.
 
-- Retail `live`: **12.1.7.71263** (interface **120107**).
+- Retail `live`: **12.1.7.71423** (interface **120107**).
 - Live HEAD: `7e9910727304619bf239e9ef67f8099200880a78`.
-- Retail `ptr`: the previously recorded 12.1.7.70740 preview has shipped as Live 12.1.7.71263; no newer preview verified in this pass.
-- WoW Forever **1.60.1.71139** (interface **16001**) runs on the modern client, so the same secret/taint model applies; verify each API's restriction metadata against the `forever` branch rather than the Retail 12.1.7 snapshot.
+- Retail `ptr`: the previously recorded 12.1.7.70740 preview has shipped as Live 12.1.7.71263; PTR 12.1.7.71238 (version only); PTR2 12.2.0.71509 is preview only.
+- WoW Forever **1.60.1.71427** (interface **16001**) runs on the modern client, so the same secret/taint model applies; verify each API's restriction metadata against the `forever` branch rather than the Retail 12.1.7 snapshot.
 - **New in Live 12.1.7** — frame strata entered the secret model: `Enum.SecretAspect` gained `FrameStrata` (30 → 31), `SimpleFrameAPI:GetFrameStrata` returns `SecretReturnsForAspect = FrameStrata`, and `SimpleFrameAPI:SetFrameStrata` moved from `SecretArguments: NotAllowed` to `AllowedWhenUntainted` with `SecretArgumentsAddAspect = FrameStrata`. Never copy a strata value off another frame; set a literal from your own config and skip when `canaccessvalue` is false.
 - **New in Live 12.1.7** — `C_Intl.*` (18 functions) and `LuaLocaleContextAPI:*` (15 methods) moved from `SecretArguments: AllowedWhenTainted` to `AllowedWhenUntainted`: tainted addon code can no longer hand a secret to `FormatCurrency`, `FormatDate`, `CompareStrings`, `ParseNumber`, `SelectPlural`, `GetSortKey` and friends. Format non-secret values only.
 - **New in Live 12.1.7** — `C_LossOfControl.GetActiveLossOfControlData` gained `SecretWhenLossOfControlRestricted`; `GetActiveLossOfControlDataByUnit` changed from `SecretWhenLossOfControlInfoRestricted` to the same flag. `C_UnitAuras.GetUnitAuras` argument 0 lost `NeverSecret`, so a unit token may itself be secret.
@@ -388,3 +388,7 @@ When fixing a secret-value or forbidden-object issue, final notes should state:
 - whether any feature behavior was intentionally reduced because the underlying information is no longer available to addons;
 - Mainline vs Classic differences if relevant;
 - in-game test steps for both unrestricted and restricted contexts.
+
+## Player position access (71423)
+
+`RequiresPlayerPositionAccess` has failure mode `ReturnNothing`; guard `C_Navigation.GetDistance()` before numeric use and do not infer restricted player coordinates.

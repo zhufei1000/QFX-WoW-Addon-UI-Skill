@@ -2,3 +2,6 @@
 skills/qfx-wow-addon-ui/references/api-index/*.json text eol=lf
 skills/qfx-wow-addon-ui/references/api-index/*.jsonl text eol=lf
 skills/qfx-wow-addon-ui/scripts/*.py text eol=lf
+# Preserve the exact bytes hashed by the API manifests.
+**/api-index/**/symbols.jsonl text eol=lf
+**/api-index/symbols.jsonl text eol=lf

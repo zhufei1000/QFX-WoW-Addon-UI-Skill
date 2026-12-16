@@ -138,6 +138,14 @@ class ApiToolTests(unittest.TestCase):
         with redirect_stdout(io.StringIO()):
             self.assertEqual(wow_api.main(["search", "NO_SUCH_SYMBOL", "--index", str(self.new)]), 1)
 
+    def test_explicit_client_and_branch_mismatch(self):
+        from contextlib import redirect_stderr
+        with redirect_stderr(io.StringIO()):
+            self.assertEqual(wow_api.main(["search", "Read", "--index", str(self.new),
+                                          "--client", "forever"]), 2)
+            self.assertEqual(wow_api.main(["search", "Read", "--index", str(self.new),
+                                          "--branch", "ptr2"]), 2)
+
     def test_snapshot_integrity_and_client_separation(self):
         other = self.root / "other-client"
         with redirect_stdout(io.StringIO()):

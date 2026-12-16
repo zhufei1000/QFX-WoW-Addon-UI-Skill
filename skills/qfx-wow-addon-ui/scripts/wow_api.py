@@ -301,6 +301,10 @@ def load_snapshot(directory):
 
 def search(args):
     manifest, records = load_snapshot(args.index)
+    if getattr(args, "client", None) and manifest["client"] != args.client:
+        raise ValueError("snapshot client does not match --client")
+    if getattr(args, "branch", None) and manifest["branch"] != args.branch:
+        raise ValueError("snapshot branch does not match --branch")
     query = args.query.casefold()
     def matches(row):
         if args.kind and row["kind"] != args.kind:
@@ -409,7 +413,7 @@ def refresh(args):
     # A clean, dedicated sparse cache lets checkout prefetch blobs in one batch.
     git(cache, "sparse-checkout", "set", DOC_PATH)
     git(cache, "checkout", "--detach", commit)
-    snapshot(cache, commit, args.branch, "retail", args.out)
+    snapshot(cache, commit, args.branch, "forever" if args.branch == "forever" else "retail", args.out)
 
 
 def main(argv=None):
@@ -424,13 +428,15 @@ def main(argv=None):
     snap.add_argument("--branch", required=True, help="Provenance label, not an inferred client family")
     snap.add_argument("--client", required=True, help="Explicit client family, e.g. retail, classic-era")
     snap.add_argument("--out", required=True)
-    fetch = sub.add_parser("refresh", help="Fetch current Retail docs into a dedicated cache and create a new snapshot")
-    fetch.add_argument("--branch", choices=("live", "ptr", "ptr2", "beta"), default="live")
+    fetch = sub.add_parser("refresh", help="Fetch current target-branch docs into a dedicated cache and create a new snapshot")
+    fetch.add_argument("--branch", choices=("live", "ptr", "ptr2", "beta", "forever"), default="live")
     fetch.add_argument("--cache", default=str(Path.home() / ".cache" / "qfx-wow-api" / "source"))
     fetch.add_argument("--out", required=True)
     find = sub.add_parser("search", help="Search the bundled index or a selected snapshot")
     find.add_argument("query")
-    find.add_argument("--index", default=str(DEFAULT_INDEX))
+    find.add_argument("--index", help="Explicit snapshot directory")
+    find.add_argument("--client", choices=("retail", "forever"))
+    find.add_argument("--branch", choices=("live", "ptr2", "forever"))
     find.add_argument("--exact", action="store_true", help="Match qualified or unqualified symbol name exactly")
     find.add_argument("--kind")
     find.add_argument("--namespace")
@@ -450,6 +456,11 @@ def main(argv=None):
         elif args.command == "search":
             if args.limit < 1:
                 raise ValueError("--limit must be positive")
+            if args.index is None:
+                branch = args.branch or ("forever" if args.client == "forever" else "live")
+                client = args.client or ("forever" if branch == "forever" else "retail")
+                args.index = str(DEFAULT_INDEX if branch == "live" else DEFAULT_INDEX / branch)
+                args.client, args.branch = client, branch
             return search(args)
         else:
             report = compare(args.before, args.after, args.include_documentation)

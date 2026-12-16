@@ -55,7 +55,7 @@ python scripts/wow_api.py refresh --branch ptr --out "$apiCache/snapshots/ptr-ne
 python scripts/wow_api.py diff "$apiCache/snapshots/live-next" "$apiCache/snapshots/ptr-next" --out "$apiCache/reports/live-to-ptr-next.json"
 ```
 
-`refresh` 的 `live/ptr/ptr2/beta` 均指该来源的 Retail 分支。Classic / MoP / TBC 等需要先核对来源仓库、实际分支和 Build，再使用显式客户端标签的 `snapshot`；不能把 Retail 快照改个标签就作为 Classic 证据。
+ `refresh` 的 `live/ptr/ptr2/beta` 均指该来源的 Retail 分支；`forever` 单独标记为 Forever。Classic / MoP / TBC 等需要先核对来源仓库、实际分支和 Build，再使用显式客户端标签的 `snapshot`；不能把 Retail 快照改个标签就作为 Classic 证据。
 
 ## 固定提交和历史比较
 
@@ -93,3 +93,15 @@ diff 同时检查新增、删除和合同变化，包括嵌套 `Payload[].Secret
 ```powershell
 python -m unittest discover -s scripts -p test_wow_api.py -v
 ```
+
+## Multi-client indexes (v1.31.0)
+
+Default: `api-index/` (Retail Live); `api-index/forever/` (Forever); `api-index/ptr2/` (Retail preview). Use `--client forever` or `--branch ptr2`; explicit `--index` remains supported and client/branch flags validate its manifest. Never silently fall back to another client.
+
+```powershell
+python scripts/wow_api.py search UnitHealth --client forever --exact
+python scripts/wow_api.py search UnitHealth --client retail --branch ptr2 --exact
+python scripts/wow_api.py refresh --branch forever --out "$apiCache/snapshots/forever-next"
+```
+
+Refresh/copy each manifest and symbols pair into its matching directory; PTR2 is not production.

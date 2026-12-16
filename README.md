@@ -1,6 +1,6 @@
 # QFX WoW Addon UI Skill
 
-Version: 1.30.0
+Version: 1.31.0
 
 This package contains one reusable agent skill, `qfx-wow-addon-ui`, for World of Warcraft addon UI design, architecture review, API-safe refactoring, and release packaging with QFX conventions. It works as a **Codex plugin** and as an **opencode skill** (or any agent that reads `SKILL.md` frontmatter).
 
@@ -9,6 +9,13 @@ This package contains one reusable agent skill, `qfx-wow-addon-ui`, for World of
 - `skills/qfx-wow-addon-ui/references/api-index/*` (pinned API manifest + symbol index)
 - `skills/qfx-wow-addon-ui/scripts/*.py` (offline API lookup, UI lint, factory drift)
 - `skills/qfx-wow-addon-ui/assets/*` (official contact icons)
+
+## What v1.31.0 changes
+
+- Refreshes Retail Live to **12.1.7.71423**; bundles separate Forever **1.60.1.71427** and Retail PTR2 **12.2.0.71509** snapshots. PTR2 is preview only.
+- Adds branch-aware offline search and Forever refresh, validates snapshot client/branch, and preserves the existing Retail default index path.
+- Documents the new `RequiresPlayerPositionAccess` precondition on `C_Navigation.GetDistance`, whose restricted call returns no values, and corrects Forever detection.
+- See `references/wow-api-2026-12-16-update.md` for pinned sources and delta counts.
 
 ## What v1.30.0 changes
 
@@ -155,9 +162,10 @@ For current Retail 12.1 development, read:
 Current baseline:
 
 ```text
-Live:    12.1.7.71263   (interface 120107)
-PTR:     not re-verified this pass (the former 12.1.7.70740 preview shipped as Live 12.1.7.71263)
-Forever: 1.60.1.71139   (interface 16001)
+Live:    12.1.7.71423   (interface 120107)
+PTR:     12.1.7.71238 (version only)
+PTR2:    12.2.0.71509 (preview)
+Forever: 1.60.1.71427   (interface 16001)
 ```
 
 Rules:

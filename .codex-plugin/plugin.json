@@ -1,6 +1,6 @@
 {
   "name": "qfx-wow-addon-ui-plugin",
-  "version": "1.30.0",
+  "version": "1.31.0",
   "description": "Reusable Codex skill for designing and refactoring World of Warcraft addon UIs and architectures using a primary scalable QFX design method inspired by EllesmereUI, with QFXWidgets factory controls (QFXUI skin), English-first multilingual layout sizing, pixel-level visual standards, trilingual typography rules, UI state and accessibility patterns, modular architecture, deferred options loading, page cache, widget refresh callbacks, central event dispatch, coalesced refresh, temporary OnUpdate, weak-table frame state, Plater/DandersFrames supplements, WoW 12.x API source-grounding rules, offline generated-API snapshots and contract diffs, WoW Forever 1.60.1 (interface 16001) branch support, and release publishing linkage for NetEase DD and NewBeeBox.",
   "author": {
     "name": "zhufei1000"
